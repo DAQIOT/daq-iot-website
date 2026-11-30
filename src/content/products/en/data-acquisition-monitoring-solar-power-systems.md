@@ -1,6 +1,10 @@
 ---
 title: Data Acquisition & Monitoring Solar Power Systems
-summary: Photovoltaic Data Acquisition & Monitoring Solution
+summary: Solar PV data acquisition and monitoring system supports multi-protocol
+  access and data collection of various devices, remote monitoring and abnormal
+  alarm, and can connect to power monitoring and dispatching platforms, suitable
+  for grid-tied, off-grid and hybrid PV power stations, microgrids and other
+  scenarios.
 image: /images/products/1755485670656224.jpg
 order: 20
 category: iot-gateways
