@@ -24,7 +24,7 @@ The terminal adopts GPRS/NB-IoT/LoRa communication, overcoming wireless communic
 
 # 2 Ordering Specifications & Model Selection
 
-![](/images/products/1692863994645916.png)
+![](/images/ms455.png)
 
 # 4 Product Features
 
@@ -154,8 +154,6 @@ If you need to customize other integration protocols, such as MQTT or configurat
 ## 8.1 Platform Data Display
 
 At the factory, the product can be set to connect to our designated open industrial IoT platform, whose interface is shown below:
-
-![](/images/ms45.png)
 
 ![](/images/ms46.png)
 
