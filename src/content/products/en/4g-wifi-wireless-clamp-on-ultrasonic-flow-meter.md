@@ -5,7 +5,7 @@ summary: Clamp-on Ultrasonic Heat Meter adopts non-intrusive measurement,
   access and remote parameter commissioning. It is widely used for flow and heat
   data collection in heating billing, water supply, chemical water treatment and
   other scenarios.
-image: /images/products/1692945398642998.jpg
+image: /images/ms74.png
 order: 215
 category: flow-sensors
 hidden: false
@@ -16,9 +16,9 @@ Clamp On Ultrasonic Flow Meter; Portable Ultrasonic Flow Meter; Non Invasive Ult
 
 # 1 Product Overview
 
-![](/images/products/1692944832177546.png)
+![](/images/ms74.png)
 
-![](/images/products/1692944916651652.png)
+![](/images/ms75.png)
 
 DAQ-GP-UF4G wireless clamp-on ultrasonic flow meter is a general-purpose ultrasonic flow meter / heat meter launched by Shanghai DAQ IoT Technology Co., Ltd., based on 4G wireless transmission and AC/DC wide-voltage power supply. It can measure the instantaneous flow and instantaneous heat flow in a pipeline. Compared with traditional flow meters, the clamp-on ultrasonic flow meter is quick and easy to install and requires no pipe cutting or flow stoppage, truly achieving non-destructive online installation.
 
@@ -134,11 +134,11 @@ If you need to customize other communication protocols, please contact our sales
 
 By default, the product connects to our designated open industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1692945057466911.png)
+![](/images/ms77.png)
 
 PC browser interface
 
-![](/images/products/1692945080190534.png)
+![](/images/ms78.jpg)
 
 Mobile WeChat access interface
 
@@ -160,6 +160,6 @@ Registration code: DGRUa7Vr9KYGunwJ
 
 # 8 Application Cases
 
-![](/images/products/1692945117165149.png)
+![](/images/ms76.png)
 
 Installation effect
