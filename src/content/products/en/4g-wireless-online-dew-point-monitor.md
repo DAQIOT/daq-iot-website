@@ -15,9 +15,9 @@ Online Dew Point Monitor; Wireless Dew Point Sensor; 4G Dew Point Monitor 4G; Co
 
 # 1 Product Overview
 
-![](/images/products/1780555412865043.png)
+![](/images/ms82.png)
 
-![](/images/products/1780555447108018.png)
+![](/images/ms83.png)
 
 SC-GP-DP4G wireless online dew point monitor is an industrial-grade, compact and portable online dew point transmitter launched by Shanghai DAQ IoT Technology Co., Ltd., providing fast, stable and repeatable temperature measurement.
 
@@ -114,11 +114,11 @@ If you need to customize other communication protocols, please contact our sales
 
 By default, the product connects to our designated open industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1780555715156367.png)
+![](/images/ms84.png)
 
 PC browser interface
 
-![](/images/products/1780555832158934.png)
+![](/images/ms85.png)
 
 Mobile WeChat access interface
 
