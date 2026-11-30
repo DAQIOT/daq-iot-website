@@ -6,7 +6,7 @@ summary: Multi-circuit electric energy acquisition monitor matched with
   enabling remote cloud access to power consumption data. Suitable for online
   energy consumption monitoring of distribution boxes in parks, factories,
   shopping malls and buildings.
-image: /images/products/1701831107581550.png
+image: /images/ms52.jpg
 order: 207
 category: current-sensors
 hidden: false
@@ -17,11 +17,11 @@ Wireless Voltage and Current Sensor; AC Voltage and Current Sensor; Multi-Circui
 
 # 1 Product Overview
 
-![](/images/products/1701830754213418.png)
+![](/images/ms52.jpg)
 
-![](/images/products/1701830765824939.png)
+![](/images/ms53.png)
 
-![](/images/products/1701830776173916.png)
+![](/images/ms54.png)
 
 The multi-circuit AC wireless voltage & current sensor / energy acquisition monitor works with multiple split-core transformers to monitor and acquire three-phase voltage, current, power and energy information, and can be used for energy consumption monitoring. It supports RS485 and 4G network interfaces, and data can be integrated with a third-party cloud platform specified by the customer. This product can realize single-phase/three-phase power consumption information monitoring. Equipped with a 4G network interface, it can connect directly to the IoT, letting users view power consumption information on mobile WeChat or a website. It is suitable for scenarios requiring online remote monitoring of power consumption information, and is easy to install with an elegant appearance.
 
@@ -150,7 +150,7 @@ Example JSON data message parsing:
 
 It can be used for power monitoring needs in various places: distribution cabinets, secondary boxes, terminal distribution boxes, etc. For example: low-voltage distribution in transformer and distribution rooms, outgoing circuits, residential buildings or communities, smart parks, industrial parks, agricultural science & technology greenhouses requiring intelligent power control, hotels, tourist areas and other distribution areas, shopping malls, factories, banks, office buildings and other comprehensive building complexes, hospitals, schools and other densely populated places, museums, cultural centers and other national-level cultural relics protection units, brick-and-wood or wooden structures, and other locations where power cables or equipment with high fire risk require monitoring nodes.
 
-![](/images/products/1701830789148197.png)
+![](/images/ms55.png)
 
 Example of platform web-side data display
 
