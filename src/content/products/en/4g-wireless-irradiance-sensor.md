@@ -16,7 +16,7 @@ Solar Irradiance Sensor; Wireless Solar Irradiance Sensor; 4G Solar Irradiance S
 
 # 1 Product Overview
 
-![](/images/products/1692841525156049.png)
+![](/images/ms80.png)
 
 DAQ-GP-LR4G wireless irradiance sensor terminal is a wireless solar radiation measurement product launched by Shanghai DAQ IoT Technology Co., Ltd. The sensor uses the photoelectric principle and can measure solar radiation in the spectral range of 0.3~3μm. The radiation sensor uses a high-precision photosensitive element with wide-spectrum absorption, high absorption over the full spectrum and good stability. At the same time, a dust cover with a light transmittance of up to 95% is installed outside the sensing element. The dust cover is specially treated to reduce dust adsorption, effectively preventing environmental factors from interfering with the internal element, and can measure solar radiation accurately.
 
@@ -121,7 +121,7 @@ If you need to customize other communication protocols, please contact our sales
 
 By default, the product connects to our designated industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1692841742176801.png)
+![](/images/ms81.png)
 
 PC browser interface
 
