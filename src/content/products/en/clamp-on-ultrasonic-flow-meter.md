@@ -12,7 +12,7 @@ hidden: false
 ---
 **Product Details**
 
-![](/images/products/1723700333966044.jpg)
+![](/images/ms76.png)
 
 ![](/images/products/1723700333897587.jpg)
 
