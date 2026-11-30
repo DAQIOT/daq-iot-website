@@ -5,7 +5,7 @@ summary: Industrial TOF Wireless Ranging Terminal, featuring single-point radar
   non-intrusive distance measurement, supports cloud access over
   4G/NB-IoT/LoRa/WiFi, remote operation and maintenance, for online monitoring
   of industrial material level, liquid level and displacement.
-image: /images/products/1783317162909867.png
+image: /images/ms88.png
 order: 222
 category: distance-position-sensors
 hidden: false
@@ -16,9 +16,9 @@ Wireless Distance Sensor; Industrial Distance Sensor; 4G Distance Sensor 4G; LoR
 
 # 1 Product Overview
 
-![](/images/products/1780559031170283.png)
+![](/images/ms88.png)
 
-![](/images/products/1780559068231951.png)
+![](/images/ms89.png)
 
 SC-GP-TF4G wireless industrial distance measurement transmitter terminal is a wireless distance measurement product for industrial fields launched by Shanghai DAQ IoT Technology Co., Ltd. This product is a single-point ranging radar upgraded based on TOF technology (Time of Flight), optimized and upgraded in terms of communication interface, input voltage and reverse connection protection, and periodically reports data via GPRS or 4G. As a new-generation distance measurement data-to-cloud product, it can widely adapt to the needs of various industrial scenarios.
 
@@ -129,13 +129,7 @@ If you need to customize other communication protocols, please contact our sales
 
 By default, the product connects to our designated industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1780559237136358.png)
-
-PC browser interface
-
-![](/images/products/1780559312117694.png)
-
-Mobile WeChat access interface
+![](/images/ms90.png)
 
 ## 6.2 User-Specified Platform
 
