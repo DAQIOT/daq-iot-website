@@ -7,7 +7,7 @@ summary: Integrated with solar lithium battery power supply and 4G wireless
   parameter configuration, suitable for remote liquid level monitoring in
   off-grid field scenarios such as rivers, reservoirs, oil tanks and pipe
   networks.
-image: /images/products/1783412901441941.png
+image: /images/ms72.png
 order: 225
 category: level-sensors
 hidden: false
@@ -18,9 +18,9 @@ hidden: false
 
 # 1 Product Overview
 
-![](/images/products/1783412748151745.png)
+![](/images/ms72.png)
 
-![](/images/products/1783412768150837.png)
+![](/images/ms73.png)
 
 DAQ-SP-RL4G solar-powered 4G wireless radar level sensor is a wireless liquid level measurement product launched by Shanghai DAQ IoT Technology Co., Ltd. It integrates a 79~81GHz millimeter-wave radar level sensing unit, a solar power module, a lithium battery energy storage unit and a 4G wireless transmission module. It continues the core advantages of radar sensors — high accuracy and high stability — while being equipped with a low-power control circuit, requiring no external mains power and relying on solar power.
 
