@@ -14,9 +14,9 @@ UV Radiation Sensor; Wireless UV Sensor; UV Index Sensor; 4G UV Radiation Sensor
 
 # 1 Product Overview
 
-![](/images/products/1765441862210461.jpg)
+![](/images/ms86.png)
 
-![](/images/products/1765441862130585.jpg)
+![](/images/ms87.png)
 
 The low-power wireless UV sensor is a type of device launched by Shanghai DAQ IoT Technology Co., Ltd. specifically for detecting and quantifying ultraviolet radiation in different bands. Its core purpose is to achieve accurate sensing, monitoring and data output of ultraviolet radiation, widely serving industry, medical care, environmental monitoring, consumer electronics and many other fields.
 
