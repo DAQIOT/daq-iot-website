@@ -1,11 +1,12 @@
 ---
 title: Wireless Current & Temperature Sensor with RS485, LoRa and NB-IoT
-summary: Split-core wireless current and temperature acquisition terminal,
-  non-invasive live installation. It supports CT energy harvesting and low-power
-  battery power supply with multiple communication options, for online
-  monitoring of current and contact temperature of motors, HVAC, lighting
-  equipment, air compressors and urban-rural power grid renovation.
-image: /images/products/1692942932388075.jpg
+summary: >-
+  SC-LP-CTLoRa and SC-GP-CTWiFi feature LoRa communication with long-life
+  lithium battery power supply, fit for scenarios of low sampling frequency
+  where external power is hard to get.
+
+  SC-GP-CTLoRaWAN adopts LoRaWAN communication and supports 220V AC / 12V DC power input. It works well for high-frequency sampling with accessible external power. The device stays online by default and supports remote parameter configuration and debugging; simply install it and connect power on site.
+image: /images/ms50.png
 order: 206
 category: current-sensors
 hidden: false
@@ -20,7 +21,7 @@ SC-LP-CTLoRa wireless current & temperature acquisition sensor terminal is equip
 
 The sensor terminal supports GPRS/4G/NB-IoT/LoRa/WiFi communication (external power supply defaults to GPRS; battery power defaults to NB-IoT/LoRa), overcoming wireless communication obstruction caused by special on-site environments, greatly simplifying on-site deployment time and reducing construction costs. It has a wide current measurement range, uses high-quality magnetic core material, features an open/close structure, and is easy to install. It is used for current monitoring and acquisition in scenarios such as AC motors, lighting equipment, air compressors, HVAC units, building automatic control systems, urban industrial grids and rural grid renovation projects.
 
-![](/images/products/1692942751159357.png)
+![](/images/ms51.png)
 
 # 3 Product Features
 
