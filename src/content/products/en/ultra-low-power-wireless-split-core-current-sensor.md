@@ -5,7 +5,7 @@ summary: Micro-power battery-powered, paired with split-core current
   NB-IoT/LoRa/GPRS wireless transmission and data reporting by cycle or current
   threshold, suitable for remote current monitoring of industrial circuits such
   as motors, HVAC, lighting and rural power grid renovation.
-image: /images/products/1692864263788852.jpg
+image: /images/ms444.png
 order: 205
 category: current-sensors
 hidden: false
@@ -16,9 +16,7 @@ Wireless Split Core Current Sensor; Split Core Current Sensor; LoRa Current Sens
 
 # 1 Product Overview
 
-![](/images/products/1692863857642374.png)
-
-![](/images/products/1692863897198300.png)
+![](/images/ms444.png)
 
 SC-LP-CT01 wireless current acquisition sensor terminal is equipped with a low-power, high-sensitivity split-core transformer. Through the principle of electromagnetic induction, it converts the large current on the primary side into a small current on the secondary side for current monitoring. It can sensitively detect the magnitude of the line current and periodically report data to a designated platform server in a wireless manner.
 
@@ -157,11 +155,13 @@ If you need to customize other integration protocols, such as MQTT or configurat
 
 At the factory, the product can be set to connect to our designated open industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1692864058138872.png)
+![](/images/ms45.png)
+
+![](/images/ms46.png)
 
 PC browser interface
 
-![](/images/products/1692864081319736.png)
+![](/images/ms47.png)
 
 Mobile WeChat access interface
 
@@ -171,7 +171,7 @@ It connects to the China Telecom IoT platform by default. Other platforms can be
 
 # 9 Application Cases
 
-![](/images/products/1692864098869013.png)
+![](/images/ms48.png)
 
 Equipment working time monitoring
 
