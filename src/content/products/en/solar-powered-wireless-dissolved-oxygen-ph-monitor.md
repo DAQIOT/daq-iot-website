@@ -6,7 +6,7 @@ summary: Self-powered by solar lithium battery, it adopts fluorescence method to
   wireless upload, suitable for remote water quality monitoring in off-grid
   field scenarios such as aquaculture, environmental water bodies, food and
   pharmaceutical industries.
-image: /images/products/1783331287352994.png
+image: /images/ms78.png
 order: 223
 category: water-quality-sensors
 hidden: false
@@ -17,7 +17,7 @@ Dissolved Oxygen Sensor; Wireless Dissolved Oxygen Sensor; Water Quality Monitor
 
 # 1 Product Overview
 
-![](/images/products/1780899385193642.png)
+![](/images/ms78.png)
 
 DAQ-SP-X4G is a solar-powered wireless dissolved oxygen & pH collector launched by Shanghai DAQ IoT Technology Co., Ltd. It supports 4G wireless communication by default and can be customized for other communication modes such as WiFi and LoRa.
 
@@ -120,19 +120,11 @@ If you need to customize other communication protocols, please contact our sales
 
 ## 6.1 System Framework
 
-![](/images/products/1780899584429730.png)
+![](/images/ms79.png)
 
 Users can also specify a cloud platform. Any private IoT cloud platform and configuration software are supported, with data protocol integration for mainstream cloud platforms such as Alibaba Cloud, Baidu Tiangong, OneNet and Tencent Cloud.
 
 By default, the product connects to our designated industrial IoT platform, whose interface is shown below:
-
-![](/images/products/1780899645137680.png)
-
-PC browser interface example
-
-![](/images/products/1780899730147015.png)
-
-Mobile WeChat access interface example
 
 # 7 FAQ
 
