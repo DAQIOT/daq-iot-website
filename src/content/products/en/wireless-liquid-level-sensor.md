@@ -5,7 +5,7 @@ summary: Submersible wireless liquid level monitoring terminal measures water
   modes including 4G/NB-IoT/LoRa/WiFi, with remote configuration and FOTA
   upgrade, suitable for online liquid level monitoring of water pools, water
   tanks, sewage and other scenarios.
-image: /images/products/1692755369451955.jpg
+image: /images/ms68.png
 order: 210
 category: level-sensors
 hidden: false
@@ -16,7 +16,7 @@ Wireless Liquid Level Sensor; 4G Liquid Level Sensor 4G; LoRa Liquid Level Senso
 
 # 1 Product Overview
 
-![](/images/products/1692243225179165.png)
+![](/images/ms68.png)
 
 DAQ-GP-TLL4G wireless liquid level sensor terminal is a wireless liquid level measurement product launched by Shanghai DAQ IoT Technology Co., Ltd. Its principle uses a Wheatstone bridge on a diffused silicon wafer: the measured medium (gas or liquid) applies pressure, changing the bridge arm resistance (piezoresistive effect) and producing a differential voltage signal. This signal is converted by a dedicated amplifier into a standard analog or digital signal corresponding to the range, which can then be converted into the pressure corresponding to the liquid level of the measured liquid. Since there is a certain coefficient proportional relationship between liquid level depth and liquid pressure, the liquid level of the measured liquid can be obtained using this relationship. The product has strong anti-interference, overload and impact resistance, low temperature drift and high stability, with very high measurement accuracy. It is an ideal liquid level measuring instrument for the field of industrial automation.
 
@@ -116,11 +116,13 @@ If you need to customize other communication protocols, please contact our sales
 
 By default, the product connects to our designated industrial IoT platform, whose interface is shown below:
 
-![](/images/products/1692243226204597.png)
+![](/images/ms69.png)
+
+![](/images/ms70.png)
 
 PC browser interface example
 
-![](/images/products/1692243227140399.png)
+![](/images/ms71.png)
 
 Mobile WeChat access interface example
 
