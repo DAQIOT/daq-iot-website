@@ -16,7 +16,7 @@ DC Voltage and Current Transmitter; RS485 DC Voltage Sensor RS485; DC Current Tr
 
 # 1 Product Overview
 
-![](/images/products/1747808009162284.png)
+![](/images/ms56.png)
 
 DAQ-GP-DCHS485 transmitter acquisition device is an industrial-grade, compact and portable DC intelligent power transmitter launched by Shanghai DAQ IoT Technology Co., Ltd., providing fast, stable and high-precision performance.
 
@@ -38,7 +38,7 @@ Facing the 4-pin terminal: GND, 485B, 485A, +12V (+E)
 
 Terminal diagram:
 
-![](/images/products/1747808333102398.png)
+![](/images/ms57.png)
 
 ## 4.3 Features
 
@@ -152,8 +152,8 @@ Response:
 
 # 7 Application Cases
 
-![](/images/products/1747808378204899.png)
+![](/images/ms58.png)
 
-![](/images/products/1747808378155623.png)
+![](/images/ms59.png)
 
-![](/images/products/1747808379932999.png)
+![](/images/ms60.png)
