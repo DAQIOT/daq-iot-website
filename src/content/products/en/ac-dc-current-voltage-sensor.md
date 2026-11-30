@@ -4,7 +4,7 @@ summary: DIN-rail AC/DC current and voltage acquisition transmitter, true RMS
   measurement, three-terminal isolation, with analog or RS485 output, suitable
   for electrical parameter monitoring in industrial power distribution, computer
   rooms and environmental protection systems.
-image: /images/products/1783323697206735.png
+image: /images/ms61.png
 order: 209
 category: current-sensors
 hidden: false
@@ -15,7 +15,7 @@ AC DC Voltage and Current Transmitter; AC DC Current Transducer; AC DC Voltage T
 
 # 1 Product Overview
 
-![](/images/products/1780900067180664.png)
+![](/images/ms61.png)
 
 The DAQ-GP-A/DCT/VT series AC/DC current and voltage sensors are one-in-one-out industrial-grade signal transmitters produced by Shanghai DAQ IoT Technology Co., Ltd., used for real-time measurement of current and voltage in AC/DC circuits. The product uses high-precision ultra-microcrystalline iron-core coils and industrial-grade chips, with true RMS measurement, featuring high accuracy, good stability and strong anti-interference capability. It can convert AC/DC electrical parameters into standard analog outputs such as DC4\~20mA, DC0\~5V, DC0~10V, or RS485 digital output, compatible with various PLCs, touch screens, DCS and industrial acquisition devices. It is widely used in electric power, communications, environmental protection, computer room monitoring, industrial measurement, distribution monitoring and other fields.
 
@@ -78,14 +78,14 @@ The DAQ-GP-A/DCT/VT series AC/DC current and voltage sensors are one-in-one-out 
 
 # 6 Outline Dimension Drawing
 
-![](/images/products/1780900169158913.png)
+![](/images/ms62.png)
 
 # 7 Wiring Diagrams
 
 ## 7.1 AC/DC Voltage Terminal Input Wiring Diagram
 
-![](/images/products/1780900300196868.png)
+![](/images/ms63.png)
 
 ## 7.2 AC/DC Current Through-Hole Input Wiring Diagram
 
-![](/images/products/1780900377112731.png)
+![](/images/ms64.png)
