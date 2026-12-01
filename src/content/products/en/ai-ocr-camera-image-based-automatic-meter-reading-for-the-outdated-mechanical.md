@@ -5,7 +5,7 @@ summary: Timed camera meter reading terminal with NB‑IoT/LoRa/4G/WiFi wireless
   upload and AI image recognition, non-intrusive for reading mechanical water,
   electricity, gas meters and pressure gauges to realize digital transformation
   of legacy meters.
-image: /images/products/1753941881590077.png
+image: /images/ms94.png
 order: 37
 category: aivision-ocr
 ---
