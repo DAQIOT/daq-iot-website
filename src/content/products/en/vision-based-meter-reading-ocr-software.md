@@ -4,11 +4,13 @@ summary: Meter vision OCR recognition software for digital and pointer dials,
   customizable recognition templates and sample training, with Modbus, MySQL,
   FTP and multi-protocol docking for automatic meter reading in industrial
   sites.
-image: /images/products/1755137746482795.png
+image: /images/ms96.png
 order: 4
 category: aivision-ocr
 ---
 # 1 **illustrate**
+
+![](/images/ms96.png)
 
 1.1 Registration is required for the first use. The trial period is 45 days. If a permanent authorization code is required, please contact the service provider .
 
@@ -34,15 +36,15 @@ category: aivision-ocr
 
 # 2 **Instructions**
 
-##  2.1 **Software Installation**
+## 2.1 **Software Installation**
 
 run it by copying it to any location in the system .
 
 ## 2.2 **Software Description**
 
-###  2.2.1 **Software Catalog**
+### 2.2.1 **Software Catalog**
 
-###  2.2.2 **Software Startup**
+### 2.2.2 **Software Startup**
 
 The software starts up as shown in the above interface, and you can switch to the application software parameter page to set parameters
 
@@ -134,48 +136,48 @@ Finally, click Test. If the configuration is correct, the following prompt will 
 
 # ❓ Frequently Asked Questions (FAQ)
 
-### 1\. What is Vision-Based Meter Reading OCR Software?
+### 1. What is Vision-Based Meter Reading OCR Software?
 
 It is an AI-powered system that uses camera images to automatically recognize and extract numerical readings from meters, gauges, and industrial instruments.
 
-* * *
+- - -
 
-### 2\. What types of meters can the OCR system read?
+### 2. What types of meters can the OCR system read?
 
 It can read analog dial meters, digital LCD/LED meters, electricity meters, water flow meters, pressure gauges, temperature indicators, and other industrial instruments.
 
-* * *
+- - -
 
-### 3\. Does the system require special cameras?
+### 3. Does the system require special cameras?
 
 No. It can work with standard IP cameras, CCTV systems, USB cameras, or industrial IoT camera modules depending on project requirements.
 
-* * *
+- - -
 
-### 4\. Can it work in real-time monitoring applications?
+### 4. Can it work in real-time monitoring applications?
 
 Yes. The system supports real-time image processing and continuous data extraction for live monitoring scenarios.
 
-* * *
+- - -
 
-### 5\. How accurate is the OCR recognition?
+### 5. How accurate is the OCR recognition?
 
 Accuracy depends on image quality and environment, but the system is optimized with AI algorithms to achieve high industrial-grade recognition performance.
 
-* * *
+- - -
 
-### 6\. Can the software be integrated with other systems?
+### 6. Can the software be integrated with other systems?
 
 Yes. It supports API integration, JSON/CSV output, and can connect with SCADA, IoT platforms, ERP systems, and cloud databases.
 
-* * *
+- - -
 
-### 7\. Does it support cloud and local deployment?
+### 7. Does it support cloud and local deployment?
 
 Yes. The system supports cloud-based deployment, on-premise installation, and edge computing solutions for different industrial environments.
 
-* * *
+- - -
 
-### 8\. What industries commonly use this system?
+### 8. What industries commonly use this system?
 
 It is widely used in power utilities, water management, oil & gas, smart factories, industrial automation, and remote infrastructure monitoring.
