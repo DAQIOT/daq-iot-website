@@ -8,7 +8,7 @@ summary: DIN-rail single-phase energy monitoring terminal with WiFi and RS485
   building scenarios.
 image: /images/products/1780972505236180.jpg
 order: 23
-category: smart-energy-meter
+category: power-monitoring-devices
 ---
 **Smart Single Phase Energy Meter WiFi RS485 DIN Rail******
 
