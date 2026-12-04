@@ -1,5 +1,6 @@
 ---
-title: Passive Wireless Current Sensor (Three-Circuit)
+title: Self-Powered Wireless Three-Circuit Current Transformer - 3-Channel
+  Current + Temp, 433MHz, CT/Battery Dual Power, Split-Core CT Optional, IP42
 summary: Passive wireless current and temperature sensor supports 3-channel
   current and 1-channel temperature acquisition. It adopts dual power supply of
   CT energy harvesting and battery, with 433MHz wireless transmission and
@@ -11,7 +12,9 @@ order: 242
 category: current-sensors
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+self-powered wireless current sensor;3 circuit ct transmitter;433mhz wireless current monitor;split core current transformer 100a 200a 600a;battery powered ct sensor;ct current or lithium battery dual power auto-switch;3-channel current measurement secondary 100ma;current ratio 1-9999 configurable;built-in ambient temp -20~85c ±2c;433mhz 150m open-field transmission;ct current 20s battery 5min interval;magnetic attachment screw fixing ip42;terminal enclosure insulation >500mohm;din-rail lora receiver rs485 modbus 120 units;ct-16 ct-20 ct-36 split-core 100a/200a/600a;electrical safety remote monitoring;distribution cabinet current monitoring;no external power sensor nodes;industrial equipment current logging;multi-circuit power distribution;transformer feeder circuit monitor;legacy panel retrofit
 
 # 1 Product Overview
 
