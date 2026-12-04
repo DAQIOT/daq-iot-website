@@ -1,5 +1,5 @@
 ---
-title: AC/DC Current and Voltage Transmitter with 4-20mA, 0-10V and RS485 Output
+title: DAQ-GP-DCHS485 Open-Type DC Voltage & Current Transmitter with RS485 Modbus RTU
 summary: DIN-rail AC/DC current and voltage acquisition transmitter, true RMS
   measurement, three-terminal isolation, with analog or RS485 output, suitable
   for electrical parameter monitoring in industrial power distribution, computer
@@ -11,7 +11,7 @@ hidden: false
 ---
 # **Keyword:**
 
-AC DC Voltage and Current Transmitter; AC DC Current Transducer; AC DC Voltage Transducer; RS485 Current and Voltage Transmitter RS485; 4-20mA Current Transmitter 4-20mA; 0-10V Voltage Transmitter 0-10V; Industrial Current and Voltage Sensor; AC DC Power Monitoring Transmitter; Modbus Current and Voltage Sensor Modbus; Multi-Output Current and Voltage Transmitter
+DC voltage current transmitter manufacturer;RS485 Modbus DC current transmitter supplier;open-type DC transmitter for PLC;industrial DC voltage transmitter RS485;DC current transducer 12-24V;RS485 Modbus RTU DC current acquisition;DC voltage current data acquisition module;Modbus RTU analog input transmitter;PLC DC current monitoring via RS485;multi-channel DC transmitter Modbus;solar DC voltage monitoring sensor;battery pack DC current transmitter;telecom DC power monitoring RS485;SCADA DC voltage current acquisition;DC equipment current monitoring transmitter
 
 # 1 Product Overview
 
