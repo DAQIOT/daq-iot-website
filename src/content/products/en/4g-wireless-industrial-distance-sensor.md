@@ -1,6 +1,6 @@
 ---
-title: 4G Wireless Industrial Distance Sensor with LoRa and NB-IoT for Position
-  Monitoring
+title: Wireless Industrial Laser Distance Meter - TOF Ranging 0.1-40m, ±5cm,
+  LoRaWAN/4G
 summary: Industrial TOF Wireless Ranging Terminal, featuring single-point radar
   non-intrusive distance measurement, supports cloud access over
   4G/NB-IoT/LoRa/WiFi, remote operation and maintenance, for online monitoring
@@ -12,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Distance Sensor; Industrial Distance Sensor; 4G Distance Sensor 4G; LoRa Distance Sensor LoRa; NB-IoT Distance Sensor NB-IoT; Wireless Position Sensor; Industrial Position Monitoring Sensor; Remote Distance Monitoring Sensor; Wireless Displacement Sensor; Industrial Displacement Monitoring Sensor
+industrial laser distance sensor manufacturer;TOF laser range finder supplier;wireless distance meter LoRaWAN;IP65 laser distance sensor;40m laser ranging module;TOF laser distance measurement principle;LoRaWAN distance sensor data acquisition;laser range finder MQTT upload;industrial ranging sensor Modbus RTU;4G laser distance meter integration;tank level monitoring sensor;silo material level measurement;industrial obstacle detection;crane anti-collision laser sensor;warehouse stacking height monitoring
 
 # 1 Product Overview
 
