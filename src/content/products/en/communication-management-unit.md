@@ -5,7 +5,8 @@ summary: This industrial protocol conversion data acquisition gateway from
   upload, and supports serial transparent transmission and Modbus gateway mode,
   equipped with 1×Ethernet port and RS232/485/422 serial ports.
 hidden: false
-title: Communication Management Unit
+title: Edge Computing Gateway & Communication Management Machine -
+  Multi-Protocol, DIN Rail, 9-48V DC
 image: /images/白底图.png
 order: 250
 category: communication-devices
@@ -15,9 +16,11 @@ docs:
     url: https://www.daq-iot.com/en/solutions/sme-digital-transformation-iot/
     title: Relevant Documents
 ---
-**Product Details**
+# **Keyword:**
 
-**1 Product Overview**
+edge computing gateway manufacturer;industrial communication management machine supplier;Modbus OPC-UA gateway DIN rail;16 port RS485 gateway;protocol conversion gateway 4G;edge computing industrial data acquisition;Modbus RTU to OPC UA gateway;MQTT edge gateway DIN rail;serial to Ethernet protocol converter;PLC data acquisition edge gateway;CNC machine tool data collection;injection molding machine monitoring;factory equipment protocol integration;SCADA edge gateway deployment;multi-PLC data aggregation
+
+# **1 Product Overview**
 
 ![](/images/分析图片.png)
 
