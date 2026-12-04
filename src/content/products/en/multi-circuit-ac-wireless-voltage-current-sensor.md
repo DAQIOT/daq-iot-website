@@ -1,5 +1,6 @@
 ---
-title: Multi-Circuit AC Wireless Voltage and Current Sensor for Energy Monitoring
+title: Multi-Circuit AC Wireless Voltage & Current Sensor - 110~250VAC, 0~120A,
+  6-Channel CT, RS485 Modbus / LoRa / WiFi, Power & Energy Monitoring
 summary: Multi-circuit electric energy acquisition monitor matched with
   split-core current transformers, capable of collecting multi-channel voltage,
   current, power and electric energy. It supports RS485 and 4G transmission,
@@ -13,7 +14,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Voltage and Current Sensor; AC Voltage and Current Sensor; Multi-Circuit Current Sensor; Wireless AC Current Sensor; Multi-Circuit Energy Monitoring Sensor; Wireless Power Monitoring Sensor; AC Energy Monitoring Sensor; Multi-Channel Current Monitoring Sensor; Wireless Voltage Monitoring Sensor; Multi-Circuit Energy Monitoring System
+multi-circuit ac current sensor;wireless voltage current transducer;6 channel ct power monitor;rs485 modbus energy meter;lora wifi power consumption sensor;open-type ct non-intrusive installation;rs485 modbus lora lorawan wifi output;voltage 110-250vac current 0-120a;power energy kwh multi-circuit monitoring;json modbus dual protocol upload;ua ub uc 3-phase voltage i1-i6 current;spare relay output k1;2-20vac power supply <=3w;110x115x60mm din mount;alibaba onenet tencent cloud docking;distribution cabinet power monitoring;secondary terminal distribution box;low-voltage power distribution room;outlet circuit energy monitoring;smart park industrial park;residential community electricity;factory shopping mall hospital school;cultural relic building fire-risk cable monitor
 
 # 1 Product Overview
 
