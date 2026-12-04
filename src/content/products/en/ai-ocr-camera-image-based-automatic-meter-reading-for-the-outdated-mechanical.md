@@ -1,6 +1,5 @@
 ---
-title: AI OCR camera Image-based Automatic Meter Reading for the Outdated
-  Mechanical Instruments
+title: Wireless Battery-Powered Timed Camera with OCR for Remote Meter Reading
 summary: Timed camera meter reading terminal with NB‑IoT/LoRa/4G/WiFi wireless
   upload and AI image recognition, non-intrusive for reading mechanical water,
   electricity, gas meters and pressure gauges to realize digital transformation
@@ -9,6 +8,10 @@ image: /images/ms94.png
 order: 37
 category: aivision-ocr
 ---
+# Keyword:
+
+wireless timed camera manufacturer;battery powered industrial camera supplier;LoRa camera for meter reading;NB-IoT timed camera IP65;solar powered surveillance camera OEM;OCR meter reading camera system;timed image capture FTP upload;wireless camera MQTT data upload;analog dial OCR recognition;remote instrument reading via camera;water meter reading automation;gas meter remote reading;pressure gauge monitoring camera;hydrology remote monitoring;geotechnical engineering time-lapse
+
 # 1 **Product overview**
 
 ![](/images/ms94.png)
@@ -116,43 +119,30 @@ Instrumentation acquisition
 # 8 **Installation guide**
 
 1. When installing the device, the camera should be aimed at the dial number as far as possible, and the cover should be kept in the closed state.
-
 2. Do not move it again after installation to prevent affecting the identification. If you need to adjust the position, please contact the technical personnel to reconfigure the identification algorithm after adjustment
-
 3. The equipment should be far away from the installation environment such as damp and rain.
-
 4. After the equipment is installed, it can be fixed with zip ties when necessary.
-
 5. The device wake-up cycle of the platform should not be too short, otherwise it will cause frequent data upload and power consumption. The device can upload photos 2000~3000 times.
-
-7. When the dial iron cover is rusty or the dial is dirty, be sure to clean the dial with a scraper or shovel until the surface is dry and free of dust or grease.
-
-9. For outdoor equipment, it is necessary to prevent fogging. A pack of 1g calcium chloride desiccant can be attached to the inner wall.
+6. When the dial iron cover is rusty or the dial is dirty, be sure to clean the dial with a scraper or shovel until the surface is dry and free of dust or grease.
+7. For outdoor equipment, it is necessary to prevent fogging. A pack of 1g calcium chloride desiccant can be attached to the inner wall.
 
 ## 8.1 **Water meter (pointer) installation**
 
 1. Wipe the water meter dial clean and apply a ring of nail free glue around the dial.
-
 2. Insert desiccant according to the installation environment of the water meter.
-
 3. Try to ensure that the orientation of the meter is as close as possible to the dial numbers.
-
 4. Wait for the device to automatically wake up (depending on the platform Settings) to see if the photos are clear. You can also use a magnet to activate the device, and the light will be on when it is activated successfully.
-
 5. After the image is uploaded successfully, contact the technical personnel to configure the device so that it reads normally.
 
 ## 8.2 **Installation of electricity meter (gas meter)**
 
 1. Remove the 3M back adhesive
-
 2. Open the cover of the meter reader.
 
 According to the actual situation, use zip ties or stickers to fix
 
 3. Try to ensure that the orientation of the meter is as close as possible to the dial numbers.
-
 4. Wait for the device to wake up automatically (according to the platform setting) to check whether the photos taken are clear. You can also use a magnet to activate the device. The light will be on when the activation is successful.
-
 5. After the image is uploaded successfully, contact the technical personnel to configure the device so that it can read normally.
 
 # 9 **matters need attention**
