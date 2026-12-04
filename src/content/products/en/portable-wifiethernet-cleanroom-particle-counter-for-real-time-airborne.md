@@ -1,5 +1,7 @@
 ---
-title: Portable Cleanroom Particle Counter with WiFi and RJ45 Ethernet
+title: Cleanliness Monitoring Instrument - Dust Particle Counter, 0.3~10μm
+  Particles, Temp/Humi/Dew Point/Wind, LoRa/LoRaWAN/WiFi/RJ45, 480×480
+  Touchscreen, IP64
 summary: Multi-function cleanliness monitor with LoRa/LoRaWAN/WiFi/RJ45 output,
   measuring particle count, temperature, humidity, dew point and wind data for
   pharmaceutical and semiconductor cleanroom air quality monitoring.
@@ -9,7 +11,7 @@ category: environmental-sensors
 ---
 # Keyword:
 
-Portable Particle Counter; Cleanroom Particle Counter; Portable Cleanroom Particle Counter; Airborne Particle Counter; Cleanroom Air Particle Counter; WiFi Particle Counter; Ethernet Particle Counter; RJ45 Particle Counter; Cleanroom Air Quality Monitoring Device; Portable Air Particle Monitoring Device
+cleanliness monitor dust particle counter;lorawan particle counter sensor;wifi dust particle monitor;pharmaceutical cleanroom particle counter;handheld airborne particle counter;particle 0.3-10μm 0-200000 particles/l 1μg/m3 resolution;pressure ±500pa ±1%;temp ±0.5c;flow ±5%@2.83l;lorawan wifi rj45 wired wireless;mqtt tcp json protocol;built-in air pump lithium battery 2000mah type-c charge;480x480 color lcd touchscreen;abs 215x114x48mm 800g;iso14644-1 gb/t16292-1996 compliant;historical data query mobile app;alarm overlimit reminder;particle 0.3-10μm 0-200000 particles/l 1μg/m3 resolution;pressure ±500pa ±1%;temp ±0.5c;flow ±5%@2.83l;lorawan wifi rj45 wired wireless;mqtt tcp json protocol;built-in air pump lithium battery 2000mah type-c charge;480x480 color lcd touchscreen;abs 215x114x48mm 800g;iso14644-1 gb/t16292-1996 compliant;historical data query mobile app;alarm overlimit reminder
 
 # 1 **Product overview**
 
