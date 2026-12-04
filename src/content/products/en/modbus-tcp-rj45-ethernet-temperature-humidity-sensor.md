@@ -1,5 +1,6 @@
 ---
-title: Modbus TCP RJ45 Ethernet Temperature and Humidity Sensor for BMS and HVAC
+title: Wireless Temperature and Humidity Sensor - -40~120°C ±0.5°C, 0~100%RH
+  ±0.1RH, LoRaWAN/WiFi/LoRa/LAN, MQTT/Modbus RTU, IP64
 summary: Ethernet temperature and humidity sensor with Modbus TCP, supports MQTT
   and cloud access for industrial and agricultural environmental monitoring.
 image: /images/a6a.jpg
@@ -9,7 +10,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Ethernet Temperature and Humidity Sensor; Modbus TCP Temperature and Humidity Sensor Modbus TCP; RJ45 Temperature and Humidity Sensor RJ45; Industrial Temperature and Humidity Sensor; Modbus TCP Humidity Sensor Modbus TCP; Network Temperature and Humidity Sensor; BMS Temperature and Humidity Sensor; HVAC Temperature and Humidity Sensor HVAC; Ethernet Environmental Monitoring Sensor; Modbus TCP Environmental Sensor Modbus TCP
+wireless temperature and humidity sensor;lorawan temp humidity sensor;wifi humidity sensor ip64;industrial wireless th sensor;modbus rtu temperature transmitter;lorawan wifi lora lan wireless transmission;mqtt tcp udp http ssl modbus rtu protocol;json payload {"T":value,"H":value,"ID":deviceid};7 cloud servers simultaneous upload;lbs base station positioning;custom heartbeat registration package;fota remote upgrade;12v dc 5.5x2.1mm center-positive;abs plastic ip64 paste screw install;industry agriculture temperature monitoring;cold chain storage humidity log;greenhouse environmental monitoring;warehouse climate control;iot environmental data collection;smart building hvac monitoring
 
 # 1 Product Overview
 
