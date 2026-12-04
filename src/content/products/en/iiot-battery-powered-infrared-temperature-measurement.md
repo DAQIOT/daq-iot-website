@@ -1,5 +1,6 @@
 ---
-title: Battery-Powered Wireless Infrared Temperature Sensor with LoRaWAN
+title: Wireless Infrared & PT100 Temperature Sensor - Non-Contact 0-500°C, PT100
+  -200~800°C, LoRaWAN/LoRa/WiFi, IP65
 summary: LoRaWAN low-power infrared temperature sensor, non-contact measurement,
   battery powered and IP65 rated for remote temperature monitoring of power and
   industrial equipment.
@@ -9,7 +10,7 @@ category: condition-monitoring-sensors
 ---
 # Keyword:
 
-Wireless Infrared Temperature Sensor; Battery Powered Temperature Sensor; LoRaWAN Temperature Sensor; Wireless Infrared Temperature Monitor; Industrial Infrared Temperature Sensor; Battery Powered Wireless Temperature Sensor; Non-Contact Infrared Temperature Sensor; LoRaWAN Infrared Temperature Sensor LoRaWAN; Remote Temperature Monitoring Sensor; Wireless Industrial Temperature Monitoring
+wireless pt100 temperature sensor;lorawan infrared temperature sensor;non contact ir temp meter ip65;battery ir temp logger;industrial wireless temp probe;ir distance factor 20:1 ±1.5% or ±2.5°C;pt100 ±0.5°C -200~800°C;12h default collection remote cfg;mqtt tcp udp http modbus rtu ssl;7 cloud servers simultaneous;lbs positioning fota upgrade;json temp+id payload;12v dc or li-battery reverse protect;industrial surface temp monitoring;difficult-to-reach moving target temp;cabinet motor bearing temp;cold chain pt100 logging;pv panel ir temp scan;piping non-intrusive temp check;alibaba/onenet/tencent cloud dock
 
 # 1 **Product Introduction**
 
