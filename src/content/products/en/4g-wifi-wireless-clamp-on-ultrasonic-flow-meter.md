@@ -1,5 +1,6 @@
 ---
-title: Clamp-On Ultrasonic Flow Meter with 4G, WiFi and Modbus RTU
+title: Wireless Clamp-On Ultrasonic Flow & Heat Meter - Non-Intrusive,
+  LoRaWAN/WiFi, IP65/IP68
 summary: Clamp-on Ultrasonic Heat Meter adopts non-intrusive measurement,
   requires no pipe cutting for fast installation, supports multi-network cloud
   access and remote parameter commissioning. It is widely used for flow and heat
@@ -12,7 +13,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Clamp On Ultrasonic Flow Meter; Portable Ultrasonic Flow Meter; Non Invasive Ultrasonic Flow Meter; 4G Ultrasonic Flow Meter 4G; Wireless Ultrasonic Flow Meter; Modbus Ultrasonic Flow Meter Modbus; WiFi Ultrasonic Flow Meter WiFi; Clamp On Water Flow Meter; Industrial Ultrasonic Flow Meter; Remote Flow Monitoring Meter
+clamp-on ultrasonic flow meter manufacturer;wireless ultrasonic heat meter supplier;non-intrusive flow meter LoRaWAN;clamp-on flow meter DN15-6000;ultrasonic flow meter IP68 sensor;clamp-on ultrasonic flow measurement principle;LoRaWAN flow meter data acquisition;ultrasonic heat meter Modbus RTU integration;flow meter MQTT cloud reporting;transit-time ultrasonic flow sensing;district heating flow metering;water supply pipe flow monitoring;chiller plant BTU metering;industrial sewage flow measurement;chemical liquid flow monitoring
 
 # 1 Product Overview
 
