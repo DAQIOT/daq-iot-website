@@ -1,5 +1,6 @@
 ---
-title: FANUC CNC Machine Tool Data Acquisition PCMCIA Network Card
+title: DAQ-SP-PCMCIA-FANUC PCMCIA Network Card for FANUC CNC - FOCAS2 Ethernet,
+  0iB/0iC/0iD/16i/18i/21i/30i/31i/32i, 100Mbps
 summary: PCMCIA network card for FANUC CNC data acquisition, converts serial to
   Ethernet with FOCAS2 protocol, compatible with multiple FANUC systems for
   machine tool data collection.
@@ -8,7 +9,9 @@ order: 254
 category: data-acquisition-terminals
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+FANUC CNC ethernet card;PCMCIA network card for CNC;FOCAS2 data acquisition card;FANUC machine tool network adapter;CNC serial to RJ45 converter;FOCAS2 protocol communication;PCMCIA slot to RJ45 Ethernet conversion;machine status idle running alarm monitoring;feed spindle coordinate load reading;program name number current line tracking;tool number alarm category capture;100Mbps transmission rate;
 
 # 1 Product Overview
 
