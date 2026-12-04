@@ -1,5 +1,6 @@
 ---
-title: Wireless UV Radiation Sensor with 4G and LoRa for UV Index Monitoring
+title: Low Power Wireless Ultraviolet Sensor - UVA 315-400nm & UVC 200-280nm,
+  0-20000/0-10000 uW/cm2, UV Lamp 0-50000 uW/cm2, 4G/LoRa/WiFi, IP65
 summary: Low-power wireless UV sensor provides multi-band UV intensity
   measurement with 4G/LoRa/WiFi connectivity for industrial, medical and
   environmental UV monitoring.
@@ -10,7 +11,7 @@ hidden: false
 ---
 # **Keyword:**
 
-UV Radiation Sensor; Wireless UV Sensor; UV Index Sensor; 4G UV Radiation Sensor 4G; LoRa UV Sensor LoRa; Industrial UV Sensor; UV Monitoring Sensor; Wireless UV Monitoring System; Remote UV Radiation Monitoring; UV Index Monitoring Device
+low power wireless uv sensor;lorawan uv irradiance sensor;4g ultraviolet sensor ip65;wifi uv radiation meter;battery uv lamp monitor;low power wireless uv sensor;lorawan uv irradiance sensor;4g ultraviolet sensor ip65;wifi uv radiation meter;battery uv lamp monitor;uv lamp intensity monitoring;sterilization equipment validation;environmental uv index station;industrial photolithography uv check;agricultural uv treatment;weather uv radiation network;cleanroom uv dose logging
 
 # 1 Product Overview
 
