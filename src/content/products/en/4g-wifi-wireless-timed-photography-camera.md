@@ -1,5 +1,6 @@
 ---
-title: 4G/WiFi Wireless Timed Photography Camera
+title: Wireless Timed Camera - Interval Snapshot, 2-5MP Lens Options,
+  WiFi/Ethernet, FTP Upload, SD Store, Pointer Dial OCR Algorithm
 summary: Industrial Wireless Timed Snapshot Camera, supports multi-network FTP
   image upload, built-in white light supplement, outdoor rainproof, applied to
   remote image monitoring for meter reading recognition, hydrology, geotechnical
@@ -9,7 +10,9 @@ order: 249
 category: industrial-cameras
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+wireless timed camera manufacturer;wifi ethernet interval camera;ip65 timed snapshot camera;pointer meter reading camera;ocr dial recognition camera;interval timed capture to ftp/SD;2.8mm 90° 0-5m / 4mm 80° 0-10m / 6mm 70° 6-20m;12v dc or battery;gaussian+canny+hough pointer detection;cnn deep learning digit ocr;remote config via browser admin/admin;built-in flash night shot;analog gauge remote reading;water conservancy level cam;geotechnical deformation timelapse;cultural relic env monitor;farm sensor panel capture;manual meter digitization;sd-card evidence photo log
 
 # 1 Product Overview
 
@@ -33,10 +36,10 @@ Lens: 2.8mm / 4mm / 6mm
 
 ![](/images/products/1781161370182505.png)
 
-| Lens | 2.8mm | 4mm | 6mm |
-| --- | --- | --- | --- |
-| Viewing angle | 90 deg | 80 deg | 70 deg |
-| Monitoring distance | 0-5 m | 0-10 m | 6-20 m |
+| Lens                | 2.8mm  | 4mm    | 6mm    |
+| ------------------- | ------ | ------ | ------ |
+| Viewing angle       | 90 deg | 80 deg | 70 deg |
+| Monitoring distance | 0-5 m  | 0-10 m | 6-20 m |
 
 Memory-card function: supported
 
@@ -76,8 +79,8 @@ Ambient temperature -30 degC to 70 degC, humidity 0-95% (non-condensing)
 
 # 5 Core Advantages
 
-- Simple installation and fast deployment, helping IoT projects go live quickly
-- Compact size
-- Rainproof design for outdoor environments
-- Built-in fill light for night photography
-- Remote parameter configuration
+* Simple installation and fast deployment, helping IoT projects go live quickly
+* Compact size
+* Rainproof design for outdoor environments
+* Built-in fill light for night photography
+* Remote parameter configuration
