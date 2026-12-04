@@ -1,5 +1,5 @@
 ---
-title: 4G Wireless Solar Irradiance Sensor with RS485 Modbus for PV Monitoring
+title: Wireless Solar Irradiance Sensor - 0-2000 W/m² Pyranometer, LoRaWAN/RS485/WiFi
 summary: Wireless Irradiance Sensor collects solar radiation data based on the
   photoelectric induction principle. It supports wireless upload over
   4G/NB-IoT/LoRa/WiFi and remote O&M with reliable protection, for solar radiant
@@ -12,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Solar Irradiance Sensor; Wireless Solar Irradiance Sensor; 4G Solar Irradiance Sensor 4G; RS485 Solar Irradiance Sensor RS485; Modbus Solar Irradiance Sensor Modbus; PV Monitoring Sensor; Solar Radiation Sensor; Remote Solar Irradiance Monitoring; Solar Power Monitoring Sensor; Photovoltaic Monitoring Sensor
+solar irradiance sensor manufacturer;wireless pyranometer supplier;LoRaWAN irradiance sensor;solar radiation sensor RS485;2000 W/m² irradiance meter;irradiance sensor Modbus RTU integration;solar radiation measurement 400-1100nm;pyranometer MQTT cloud upload;LoRaWAN solar monitoring sensor;irradiance data acquisition system;photovoltaic plant irradiance monitoring;solar farm performance monitoring;meteorological radiation station;agricultural greenhouse light monitoring;building material aging test
 
 # 1 Product Overview
 
