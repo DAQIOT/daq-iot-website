@@ -1,5 +1,6 @@
 ---
-title: IoT Gateway - Industrial Protocol Conversion Data Acquisition Gateway
+title: IOT Gateway Industrial Protocol Conversion & Data Acquisition Gateway -
+  Modbus RTU/TCP to MQTT+JSON, RS232/485/422, Ethernet/4G/WiFi, <5W
 summary: Industrial WiFi and Ethernet IoT Gateway supporting TCP, UDP, MQTT,
   HTTP, ARP, ICMP, DHCP, and DNS protocols for remote monitoring, industrial
   automation, PLC communication, SCADA integration and IIoT applications.
@@ -8,7 +9,11 @@ order: 256
 category: iot-gateways
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+industrial iot protocol gateway;modbus to mqtt json gateway;rs232 rs485 rs422 serial gateway;plc data acquisition gateway 4g;ethernet wifi iot data gateway;modbus rtu to mqtt+json conversion;auto-poll plc / modbus meter / dl-t645 meter;transparent serial server and modbus gateway;mqtt/tcp/udp/http/modbus-rtu upload;9-24v dc wide input <5w;ethernet/4g/wifi interfaces;web config 192.168.100.1 admin;json payload {ID,value} to any cloud;aliyun and mainstream cloud docking;direct database storage;109x87x45mm -40\~85c;modbus rtu to mqtt+json conversion;auto-poll plc / modbus meter / dl-t645 meter;transparent serial server and modbus gateway;mqtt/tcp/udp/http/modbus-rtu upload;9-24v dc wide input <5w;ethernet/4g/wifi interfaces;web config 192.168.100.1 admin;json payload {ID,value} to any cloud;aliyun and mainstream cloud docking;direct database storage;109x87x45mm -40\~85c
+
+# **1 Product Details**
 
 ![](/images/products/1780889620891756.jpg)
 
