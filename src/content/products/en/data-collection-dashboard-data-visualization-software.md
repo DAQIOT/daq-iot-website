@@ -1,5 +1,6 @@
 ---
-title: Data Collection Dashboard - Data Visualization Software
+title: Data Acquisition Dashboard - Zero-Code BI Visualization for Industrial
+  Large Screens
 summary: Multi-terminal visualization dashboard software with drag-and-drop
   configuration, multi-source data access for privately deployed large-screen
   cockpit display.
@@ -7,7 +8,11 @@ image: /images/products/1755068175810044.jpg
 order: 1
 category: data-visualization-system
 ---
-1 **Product Overview**  
+# Keyword:
+
+BI dashboard software manufacturer;data visualization software supplier;zero-code dashboard builder;industrial large screen software;IoT data visualization platform;zero-code drag-drop dashboard design;MQTT EMQX data push visualization;JDBC SQL dataset dashboard;HTTP API data binding chart;ECharts Vue2 custom plugin dashboard;executive cockpit dashboard;industrial report analysis big screen;IoT data display video wall;manufacturing KPI monitoring dashboard;energy management visualization
+
+# 1 **Product Overview**  
 
 The Data Collection Dashboard is a client software tool for data visualization report display on large - screen devices such as Windows systems and Android systems, launched by Shanghai Data Collection IoT Technology. It is a productivity tool that can be used out - of - the - box. It can be installed on industrial computers, Android boxes, conference tablet all - in - one machines, advertising machines and other devices.
 
@@ -21,19 +26,13 @@ Our company solemnly promises: What you purchase is not just a product, but also
 
 # 3 **Product features and advantages**
 
-- Drag-and-drop design for quick response to ever-changing business needs; low-code secondary development to easily meet personalized requirements.
-
-- Rich data sources: Relational databases, big data components, data files, external data APIs, Internet of Things, etc.
-
-- Drag-and-drop design: Flexibly combine to design data visualization reports like a jigsaw puzzle, with what you see is what you get.
-
-- Multi-terminal support: Support designing visual dashboards for different resolution display terminals such as desktops, mobile phones, tablets, and tiled screens.
-
-- Configure interactions: Implement interactive requirements such as clicks, jumps, pop-ups, drill-downs, chart linkages, and data filtering through configuration.
-
-- Report push: Automatically push to channels such as enterprise WeChat groups, DingTalk groups, Email, and large-screen devices.
-
-- Intranet private deployment: Take autonomous control of data security.
+* Drag-and-drop design for quick response to ever-changing business needs; low-code secondary development to easily meet personalized requirements.
+* Rich data sources: Relational databases, big data components, data files, external data APIs, Internet of Things, etc.
+* Drag-and-drop design: Flexibly combine to design data visualization reports like a jigsaw puzzle, with what you see is what you get.
+* Multi-terminal support: Support designing visual dashboards for different resolution display terminals such as desktops, mobile phones, tablets, and tiled screens.
+* Configure interactions: Implement interactive requirements such as clicks, jumps, pop-ups, drill-downs, chart linkages, and data filtering through configuration.
+* Report push: Automatically push to channels such as enterprise WeChat groups, DingTalk groups, Email, and large-screen devices.
+* Intranet private deployment: Take autonomous control of data security.
 
 # 4 **Product functions**
 
@@ -41,44 +40,44 @@ System functional architecture
 
 ## 4.1 **Data access**
 
-##  4.2 Visual design
+## 4.2 Visual design
 
 ## 4.3 **Automatic push of data dashboard**
 
-##  4.4 **Large screen display**
+## 4.4 **Large screen display**
 
-##  4.5 **Data Portal**
+## 4.5 **Data Portal**
 
 You can view data reports anytime and anywhere in the mobile APP client.
 
 ## 4.6 **Low-code expansion**
 
-##  4.7 **System management**
+## 4.7 **System management**
 
-#  5 **Project implementation process**
+# 5 **Project implementation process**
 
 The project implementation of this product can be divided into the following steps: data collection, design material upload, visual design, report release and other links.![94b27c2475df479502b982b83935a024.jpg](/static/upload/image/20250813/1755068101207409.jpg)
 
 # 6 **Typical cases**
 
-##  FAQ – Solar Powered Wireless Sensors
+## FAQ – Solar Powered Wireless Sensors
 
-### 1\. Can the sensors work without sunlight for long periods?
+### 1. Can the sensors work without sunlight for long periods?
 
 Yes, built-in battery storage ensures continuous operation even during low sunlight conditions.
 
-### 2\. What communication methods are supported?
+### 2. What communication methods are supported?
 
 Depending on configuration, the system can support LoRa, 4G, NB-IoT, or other wireless IoT protocols.
 
-### 3\. Are the sensors suitable for harsh outdoor environments?
+### 3. Are the sensors suitable for harsh outdoor environments?
 
 Yes, they are designed with IP-rated waterproof and dustproof protection for outdoor use.
 
-### 4\. Can multiple sensors be integrated into one system?
+### 4. Can multiple sensors be integrated into one system?
 
 Yes, the system supports multi-node sensor networks for centralized monitoring.
 
-### 5\. Is remote monitoring available?
+### 5. Is remote monitoring available?
 
 Yes, data can be transmitted to cloud platforms or SCADA systems for remote access.
