@@ -1,5 +1,6 @@
 ---
-title: Ethernet DTU
+title: Industrial Ethernet DTU - Dual Serial Port Server, RS232+RS485, Modbus
+  RTU/TCP, JSON, DL/T645, 7-30V DC
 summary: Ethernet DTU Dual Serial Server with optimized TCP/IP protocol stack.
   It supports RS485/RS232 serial-to-Ethernet conversion, multi-protocol
   conversion and transparent transmission, static IP and DHCP, suited for IoT
@@ -10,7 +11,9 @@ order: 257
 category: communication-devices
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+ethernet dtu manufacturer;dual serial port server supplier;rs485 to ethernet dtu;rs232 rs485 tcp ip converter;modbus rtu to mqtt gateway;dual serial transparent transmission;modbus rtu to modbus tcp conversion;modbus rtu json auto-polling upload;dl/t645 dl/t698 json conversion;static ip dhcp auto network;6 simultaneous tcp udp mqtt channels;ota remote upgrade;web lan cloud config;industrial data acquisition;smart agriculture iot;power energy monitoring;environmental monitoring;smart home system;security management;transportation entertainment iot
 
 # 1 Product Description
 
