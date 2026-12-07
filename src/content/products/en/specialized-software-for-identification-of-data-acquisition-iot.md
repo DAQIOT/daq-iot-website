@@ -1,6 +1,7 @@
 ---
-title: Specialized Software for Identification of Data Acquisition & IoT
-  Meters/Instruments
+title: Instrument Vision Local Image Recognition System - 2.0~8.0MP Camera,
+  WiFi/4G Upload, Gaussian Filter + Canny Edge + Hough Transform + CNN
+  Pointer/Digit/OCR Recognition, DC12V/PoE, SD + FTP, Bracket Mount
 summary: IoT data‑acquisition software compatible with diverse terminals and
   mainstream industrial protocols, featuring real‑time monitoring and
   threshold‑based alarms, capable of integrating with SCADA, EMS and cloud
@@ -9,6 +10,10 @@ image: /images/products/1755068889938831.jpg
 order: 3
 category: aivision-ocr
 ---
+# Keyword:
+
+local image recognition camera;instrument vision reader;pointer meter recognition camera;digital display ocr camera;wifi 4g inspection camera;poe industrial camera;bracket mount meter camera;gaussian filtering denoise;canny edge detection contour extraction;hough transform pointer scale detection;cnn deep learning digit/text location;analog pointer angle zero-scale algorithm;liquid level detection via hough;scheduled photo video record;sd card storage ftp upload;wifi 4g transmission;outdoor rainproof bracket mount;dc12v or poe power;analog instrument automatic reading;digital meter digit capture;cultural relics photo monitoring;geotechnical engineering snapshot;hydrology water conservancy camera;intranet identification solution;on-site instrument installation case
+
 Click on the link to view the software details
 
 https://www.yidianzixun.com/article/0vfbpJts
