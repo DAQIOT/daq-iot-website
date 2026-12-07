@@ -1,12 +1,16 @@
 ---
-title: Energy Management System
+title: Energy Management System V1.1 - SOA Microservices Architecture,
+  Private/Public Cloud, Windows/Linux, Web/iOS/Android, MODBUS/DL-T645/MBus,
+  SaaS or On-Premise, Drag-Drop Web Configuration
 summary: System Brief Introduction
 image: /images/products/1741850953375132.jpg
 order: 260
 category: industrial-iot-platform
 hidden: false
 ---
-**Product Details**
+# Keyword:
+
+energy management system;enterprise energy monitoring software;ems software provider;energy consumption analytics platform;utility management software;industrial energy monitoring system;cloud ems platform;solar energy management platform;SOA microservices architecture;B/S architecture application layer;private cloud and public cloud deployment;Windows/Linux cross-platform;Web/iOS/Android mobile access;drag-drop Web page configuration;DAQ communication manager fieldbus conversion;MODBUS DL/T645 MBus protocols;secondary protocol development;hierarchical classified subdivided energy statistics;hourly daily monthly yearly YoY MoM ratio analysis;line loss analysis water electricity gas leakage detection;energy consumption threshold alarm sound-light SMS app;algorithm-based energy consumption forecast model;cost center and demand/power-factor monitoring;benchmark energy indicator;power quality harmonics three-phase imbalance;Web SCADA online configuration dashboard; ultrasonic clamp-on water meter non-intrusive; split-core CT induction power harvesting; 4G infrared meter reading default 5min JSON TCP/UDP; web BI dashboard minutes build;industrial enterprise energy saving;commercial building energy management;public building energy monitoring;industrial park 40+ substations 1k+ meters 400k data points;commercial office complex 200k sqm classified energy;tenant sub-metering billing;power quality monitoring;government regulatory platform reporting;BA system data sharing
 
 **System Brief Introduction**
 
@@ -16,12 +20,12 @@ The Energy Management System is built on the latest service-oriented, cloud-comp
 
 **Major Functions**
 
-| Function | Description |
-| --- | --- |
-| Energy data acquisition | Supports mainstream communication protocols and various communication interfaces, wired or wireless |
-| Energy data statistics | Automatic hourly/daily/monthly/yearly, year-on-year, month-on-month and share analysis; classification/item/area/group analysis; energy-use ranking |
-| Line-loss analysis | Timely detection of leakage and waste |
-| Energy alarm | Configurable safe-operation and energy-use alarm thresholds with sound-and-light, SMS and App alarms |
+| Function                | Description                                                                                                                                         |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Energy data acquisition | Supports mainstream communication protocols and various communication interfaces, wired or wireless                                                 |
+| Energy data statistics  | Automatic hourly/daily/monthly/yearly, year-on-year, month-on-month and share analysis; classification/item/area/group analysis; energy-use ranking |
+| Line-loss analysis      | Timely detection of leakage and waste                                                                                                               |
+| Energy alarm            | Configurable safe-operation and energy-use alarm thresholds with sound-and-light, SMS and App alarms                                                |
 
 ![](/images/products/1741835940508033.png)
 
@@ -120,6 +124,7 @@ The retrofit project uses the latest smart sensors and wireless transmission tec
 Project overview: the park has more than 40 unattended box-type substations and hundreds each of water meters, gas meters and heat meters; management and O&M face huge challenges.
 
 Owner requirements:
+
 1. Ensure electrical safety through the energy management system
 2. Effectively manage all types of energy use in the park and continuously reduce energy costs
 3. Improve O&M and management efficiency through a cloud platform
