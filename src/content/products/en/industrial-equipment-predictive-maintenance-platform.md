@@ -1,12 +1,17 @@
 ---
-title: Industrial Equipment Predictive Maintenance Platform
+title: Industrial Equipment Predictive Maintenance Platform V1.1 - Equipment
+  Health Index, 4-Tier Asset Hierarchy, ISO10816 Vibration Severity,
+  Bearing/Gear Fault Spectrum, DeepSeek AI Diagnostic Report, HTTP Data Push,
+  Multi-Level Alarm
 summary: Figure 1-1 Login screen
 image: /images/products/1780904434639071.png
 order: 264
 category: industrial-iot-platform
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+predictive maintenance platform;industrial equipment health monitoring software;vibration monitoring analytics platform;machine condition monitoring software;machine health monitoring platform;fault diagnosis software;pdm platform;rotating equipment monitoring system;4-tier asset hierarchy factory-workshop-unit-sensor;sensor auto-learning self-study 5 days default;timed spot-check vs continuous monitoring modes;timed/interval/staggered wake-up modes;sensor config machine size bearing type gear algorithm shaft speed method;health index 0-100 scoring with inspection advice;ISO10816 vibration severity excellent-good-medium-poor;XYZ 3-axis vibration velocity acceleration displacement amplitude;vibration sound flux phase spectrum analysis;bearing fault spectrum inner/outer/cage/rolling element;gear fault spectrum;shaft centerline orbit;SPC control chart abnormal trend;RUL remaining useful life prediction;30-day history trend equipment efficiency;DeepSeek AI diagnostic report generation;HTTP POST data push up to 3 URLs 3s validation;multi-level alarm push rules with cache time and thresholds;RS485 WiFi sensor extra config;Excel alarm report export;rotating machinery fault diagnosis;motor pump fan bearing monitoring;gear gearbox condition monitoring;centrifuge machine health;steam turbine monitoring;industrial factory PdM program;unmanned machine inspection;remote equipment health assessment;maintenance work order prioritization
 
 # **1 Equipment Registration**
 
@@ -24,9 +29,9 @@ hidden: false
 4. After the unit is created, click Upload Photo on the unit screen to upload a photo of the unit.
 5. To register a sensor, first select the corresponding unit, click New Monitoring Device, enter the device number (which can be scanned from the sensor's QR code), then fill in the monitoring-point name, sensor model and power-supply method according to the monitoring-point information.
 
-- The sensor number and model are marked on the sensor label.
-- The monitoring-point name can describe the actual installation position for easy later lookup.
-- After the device is bound, contact our staff to configure it; once configured, abnormality diagnosis can proceed normally.
+* The sensor number and model are marked on the sensor label.
+* The monitoring-point name can describe the actual installation position for easy later lookup.
+* After the device is bound, contact our staff to configure it; once configured, abnormality diagnosis can proceed normally.
 
 ## **1.3 Sensor Configuration**
 
@@ -36,31 +41,31 @@ Machine size type: select the machine size type based on the power of the machin
 
 Device operating mode: timed inspection mode and continuous monitoring mode.
 
-- Timed inspection mode: simulates manual inspection. When the wake-up time arrives, the sensor performs one data-acquisition diagnosis of the machine and reports one diagnosis result.
-- Continuous monitoring mode: the sensor works continuously, monitoring machine health in real time. Note that although the sensor runs continuously, it does not report a diagnosis result on every run — only when the machine's operating state changes markedly or the health index changes markedly. This mode can only be used with mains-powered sensors.
+* Timed inspection mode: simulates manual inspection. When the wake-up time arrives, the sensor performs one data-acquisition diagnosis of the machine and reports one diagnosis result.
+* Continuous monitoring mode: the sensor works continuously, monitoring machine health in real time. Note that although the sensor runs continuously, it does not report a diagnosis result on every run — only when the machine's operating state changes markedly or the health index changes markedly. This mode can only be used with mains-powered sensors.
 
 Re-learn device state: resets the sensor's self-learning function. Normally this switch should be turned on once after the device is installed. It can also be turned on after the machine is repaired, so the sensor re-learns.
 
 Wake-up mode: timed wake-up, interval wake-up, staggered wake-up.
 
-- Timed wake-up: based on 00:00 each day, the sensor wakes to work when the current time is an integer multiple of the wake-up interval.
-- Interval wake-up: based on the sensor's current sleep time, the sensor wakes again after the wake-up interval.
-- Staggered wake-up: on top of timed wake-up, adds a staggered time offset before waking.
+* Timed wake-up: based on 00:00 each day, the sensor wakes to work when the current time is an integer multiple of the wake-up interval.
+* Interval wake-up: based on the sensor's current sleep time, the sensor wakes again after the wake-up interval.
+* Staggered wake-up: on top of timed wake-up, adds a staggered time offset before waking.
 
 2. Advanced configuration
 
-- Detection object: select the corresponding detection object according to the component at the actual installation point.
-- Number of blades: required when the detection object is blades.
-- Gear algorithm: required when the detection object is a gearbox. If the gearbox parameters are known, the spectrum algorithm can be selected; otherwise select the time-domain algorithm.
-- Bearing type: rolling bearing or sliding bearing, chosen according to the bearing type at the installation point.
-- Rolling-bearing algorithm: if the bearing model is known, enter the model and select the spectrum algorithm; if not, select the time-domain algorithm and enter NULL for the bearing model.
-- Bearing quantity: single bearing or double bearing. If the installation point has two bearings, select double bearing and enter both models.
-- Criterion for judging operating state: by default the vibration sensor is preferred.
-- Threshold: enter the corresponding threshold for the selected criterion sensor. When the measured value exceeds the threshold, the sensor considers the machine to be running; otherwise it is not running.
-- Speed algorithm:
-- Calculate speed from vibration: the sensor calculates speed from the vibration spectrum; the speed range is generally the actual speed fluctuation range.
-- Calculate speed from magnetic flux: requires the rated speed and the motor's current frequency. Generally used at motor-side points.
-- Direct reading of speed from magnetic flux: used only on special motors.
+* Detection object: select the corresponding detection object according to the component at the actual installation point.
+* Number of blades: required when the detection object is blades.
+* Gear algorithm: required when the detection object is a gearbox. If the gearbox parameters are known, the spectrum algorithm can be selected; otherwise select the time-domain algorithm.
+* Bearing type: rolling bearing or sliding bearing, chosen according to the bearing type at the installation point.
+* Rolling-bearing algorithm: if the bearing model is known, enter the model and select the spectrum algorithm; if not, select the time-domain algorithm and enter NULL for the bearing model.
+* Bearing quantity: single bearing or double bearing. If the installation point has two bearings, select double bearing and enter both models.
+* Criterion for judging operating state: by default the vibration sensor is preferred.
+* Threshold: enter the corresponding threshold for the selected criterion sensor. When the measured value exceeds the threshold, the sensor considers the machine to be running; otherwise it is not running.
+* Speed algorithm:
+* Calculate speed from vibration: the sensor calculates speed from the vibration spectrum; the speed range is generally the actual speed fluctuation range.
+* Calculate speed from magnetic flux: requires the rated speed and the motor's current frequency. Generally used at motor-side points.
+* Direct reading of speed from magnetic flux: used only on special motors.
 
 # **2 Daily Management Settings**
 
@@ -134,16 +139,16 @@ Note that the data shown on the Basic Information page is not always the latest 
 
 **Figure 2-8 Basic operating results**
 
-- Machine diagnosis result: expresses machine health intuitively with a single health index. The health score is a composite indicator fusing equipment faults, vibration severity, SPC monitoring and other monitored data, letting users quickly grasp the machine's current health and inspection recommendation. Health score: 0-20 red, recommended shutdown; 21-40 orange, recommended inspection; 41-60 yellow, key attention; 60-80 light green, attention; 80-100 green, normal.
-- Maintenance advice: specific maintenance advice based on abnormal monitoring results, greatly shortening the worker's inspection process.
-- Equipment abnormality monitoring: lists abnormal indicators, fault types and their severity in detail.
-- State degradation: lists abnormal trends in the monitoring data; an abnormal trend is likely a sign of degrading machine health.
-- Remaining service life: the predicted remaining working hours derived from historical data trends, for the user's reference.
-- Monitoring-device status: shows the sensor's online/offline status in real time.
-- Basic values: speed, temperature, loudness and impact. Impact refers to the stability of the vibration signal; generally a value below 4 is normal for equipment, while reciprocating equipment tends to have a higher impact value.
-- Last 30 days' data: vibration velocity, temperature, loudness, health index, speed and daily overall equipment effectiveness. Daily OEE is the proportion of daily working hours; for example if the equipment ran 12 hours in a day, that day's OEE is 50%.
-- Vibration values: vibration velocity, acceleration, displacement and amplitude for the x, y and z axes (Figure 2-9).
-- Vibration severity: derived from the ISO10816 international standard. As shown in Figure 2-11, the current motor's maximum vibration velocity is 1.348mm/s on the z axis and the motor is a class-2 medium motor. Per ISO10816 the velocity falls in the light-green range, so the vibration severity indicator is shown as "good" on the platform page.
+* Machine diagnosis result: expresses machine health intuitively with a single health index. The health score is a composite indicator fusing equipment faults, vibration severity, SPC monitoring and other monitored data, letting users quickly grasp the machine's current health and inspection recommendation. Health score: 0-20 red, recommended shutdown; 21-40 orange, recommended inspection; 41-60 yellow, key attention; 60-80 light green, attention; 80-100 green, normal.
+* Maintenance advice: specific maintenance advice based on abnormal monitoring results, greatly shortening the worker's inspection process.
+* Equipment abnormality monitoring: lists abnormal indicators, fault types and their severity in detail.
+* State degradation: lists abnormal trends in the monitoring data; an abnormal trend is likely a sign of degrading machine health.
+* Remaining service life: the predicted remaining working hours derived from historical data trends, for the user's reference.
+* Monitoring-device status: shows the sensor's online/offline status in real time.
+* Basic values: speed, temperature, loudness and impact. Impact refers to the stability of the vibration signal; generally a value below 4 is normal for equipment, while reciprocating equipment tends to have a higher impact value.
+* Last 30 days' data: vibration velocity, temperature, loudness, health index, speed and daily overall equipment effectiveness. Daily OEE is the proportion of daily working hours; for example if the equipment ran 12 hours in a day, that day's OEE is 50%.
+* Vibration values: vibration velocity, acceleration, displacement and amplitude for the x, y and z axes (Figure 2-9).
+* Vibration severity: derived from the ISO10816 international standard. As shown in Figure 2-11, the current motor's maximum vibration velocity is 1.348mm/s on the z axis and the motor is a class-2 medium motor. Per ISO10816 the velocity falls in the light-green range, so the vibration severity indicator is shown as "good" on the platform page.
 
 ![](/images/products/1780902493373523.png)
 
@@ -231,13 +236,14 @@ Daily Management -> select a unit -> select a point -> Historical Data. This pag
 
 The historical data list provides filtering by operating state, complete data and complete diagnosis process.
 
-- Click the filter marker after "Operating state" and choose "Yes" to show running data, or "No" to show non-running data.
-- Click the filter marker after "Complete data" and choose "Yes" to show historical data whose time-domain data can be viewed; only when the historical data is complete can you download the time-domain data using the Download icon
+* Click the filter marker after "Operating state" and choose "Yes" to show running data, or "No" to show non-running data.
+* Click the filter marker after "Complete data" and choose "Yes" to show historical data whose time-domain data can be viewed; only when the historical data is complete can you download the time-domain data using the Download icon
 
 ![](/images/products/1780903495138936.png)
 
 .
-- Click the filter marker after "Complete diagnosis process" and choose "Yes" to show data that went through the full diagnosis process; only such data has fault diagnosis results.
+
+* Click the filter marker after "Complete diagnosis process" and choose "Yes" to show data that went through the full diagnosis process; only such data has fault diagnosis results.
 
 The last column of the historical data list provides data download; click the download icon
 
@@ -327,16 +333,16 @@ On the user asset-allocation screen click
 
 ![](/images/products/1780903807543938.png)
 
--> Create User -> fill in the user-group details and allocate permissions and activation method -> jump to the activation prompt screen (Activate) -> create user name and password (the password must contain one uppercase letter, one lowercase letter, one special character and eight digits) -> done.
+\-> Create User -> fill in the user-group details and allocate permissions and activation method -> jump to the activation prompt screen (Activate) -> create user name and password (the password must contain one uppercase letter, one lowercase letter, one special character and eight digits) -> done.
 
 To create multiple sub-accounts, simply continue creating accounts on the User Management screen following the steps above. All account details are shown on the User Management screen.
 
 ## **3.2 Personal Settings**
 
-- Platform name: shown in the upper left after login.
-- Platform logo: shown in the upper left after login.
-- Language selection: choose the Chinese or English interface.
-- Large-screen monitoring function: enables the large-screen monitoring feature when turned on.
+* Platform name: shown in the upper left after login.
+* Platform logo: shown in the upper left after login.
+* Language selection: choose the Chinese or English interface.
+* Large-screen monitoring function: enables the large-screen monitoring feature when turned on.
 
 ## **3.3 HTTP Data Push Settings**
 
