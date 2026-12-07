@@ -1,5 +1,6 @@
 ---
-title: Solar-Powered Wireless Sensor Remote Monitor
+title: DAQ-SP-X4G Solar-Powered Wireless RTU - 4G, RS485, 4.2W Solar Panel, 4Ah
+  Battery, IP65, External Multi-Sensor, Remote Cloud Monitoring
 summary: Solar-powered 4G wireless RTU collector with IP65 rainproof rating,
   compatible with various RS485 sensors, supporting remote parameter
   configuration and FOTA upgrade for outdoor off-grid remote monitoring of
@@ -9,7 +10,9 @@ order: 251
 category: data-acquisition-terminals
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+solar powered wireless rtu;4g solar data collector;rs485 solar rtu;outdoor solar sensor monitor;ip65 solar rtu;4g wireless sensor gateway;rs485 external sensor interface;5v/12v@1a output;4.2w solar panel 4ah battery expandable;≤3w default power;4g default wifi lora customizable;rs485 tcp udp http mqtt modbus json;json data format temp wind liquid level illumination;alibaba baidu onenet tencent cloud;fota remote upgrade;ip65 175x165x45mm;-20~60°C;built-in 4g sim card optional own sim;outdoor remote monitoring;water level monitoring;temperature humidity monitoring;illumination monitoring;wind speed direction monitoring;tilt angle monitoring;infrared meter reading;outdoor no-power scenarios;environmental monitoring;agriculture iot
 
 # 1 Product Overview
 
