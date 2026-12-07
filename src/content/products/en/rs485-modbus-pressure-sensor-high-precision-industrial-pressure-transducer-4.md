@@ -1,5 +1,6 @@
 ---
-title: High-Precision RS485 Modbus Pressure Transducer with 4-20mA Output
+title: RS485 Pressure Sensor - -100kPa~100MPa, 4-20mA/0-10V/RS485 Modbus, 316L
+  SS, IP65/IP67, 0.2%/0.5% FS
 summary: High-accuracy RS485 Modbus pressure transducer sensor for industrial
   automation, water treatment, HVAC, hydraulic systems, pumps, pipelines, and
   remote monitoring applications. Supports Modbus RTU communication with
@@ -10,7 +11,7 @@ category: pressure-sensors
 ---
 # Keyword:
 
-RS485 Pressure Transducer RS485; Industrial Pressure Transducer; Modbus Pressure Sensor Modbus; High Precision Pressure Sensor; 4-20mA Pressure Transducer 4-20mA; RS485 Pressure Sensor RS485; Digital Pressure Transducer; Industrial Pressure Sensor with Modbus Modbus; Pressure Monitoring Sensor; RS485 4-20mA Pressure Transmitter RS485 4-20mA
+RS485 pressure sensor;316L stainless steel pressure transmitter;4-20ma pressure sensor;modbus rtu pressure transmitter;ip67 pressure sensor;liquid gas pressure sensor;gauge absolute negative pressure sensor;-100kpa to 100mpa pressure range;4-20ma 0-10v 0-5v rs485 multi-output;modbus-rtu protocol 6-30vdc;0.2%fs 0.5%fs accuracy;200% overload capacity;10g vibration resistance;±0.1%fs/year stability;±0.01%fs/°c temperature drift;hermann connector waterproof aviation plug;ip65 ip67 protection;media temp -20~70°C;316L diaphragm 304 housing;national defense industry;chemical industry;electric power;environmental protection;water conservancy;water supply;process control;automatic detection;pressure measurement instrumentation.
 
 # 1 Product Introduction
 
@@ -82,19 +83,12 @@ As an expert in industrial data collection, Shucai IoT provides free IoT solutio
 1.**Installation must be carried out only when the system is depressurized and the power supply is disconnected.**
 
 2. **Do not use the transmitter to measure media that are incompatible with the wetted materials of the sensor.**
-
 3. **Do not modify, disassemble, or alter the device in any way.**
-
 4. As this product is a low-voltage electronic device, ensure that both the pressure source and power supply are disconnected before wiring or maintenance to prevent accidents caused by media leakage or ejection.
-
 5. For pressure ranges below **0.03 MPa** , vertical installation is recommended (except for models specifically designed for gas measurement) to ensure optimal measurement accuracy.
-
 6. When measuring high-temperature steam or gas media, ensure that the medium temperature does not exceed the transmitter's specified operating temperature range. If necessary, install a cooling device or siphon tube to reduce the temperature at the sensing element.
-
 7. During installation, use a wrench to tighten the transmitter at the hexagonal fitting located at the base of the process connection. Do not rotate the upper housing directly, as this may damage or disconnect the electrical wiring.
-
 8. Verify that the power supply voltage complies with the transmitter's specified requirements and that the maximum pressure of the pressure source does not exceed the transmitter's rated pressure range.
-
 9. The sensing element is a precision component. Users should not disassemble the sensor or touch the pressure diaphragm, as this may result in permanent damage and affect measurement performance.
 
 ### Safety Notes
