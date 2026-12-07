@@ -1,5 +1,6 @@
 ---
-title: RS485 Bus Sharer
+title: RS485 Bus Sharer - Two Masters One Slave Conflict Resolver with 3×RS485,
+  ESD Protection, DIN Rail
 summary: RS485 multiplexing data-sharing processor solves dual-master
   single-slave communication conflicts, supports adjustable baud rate and
   multiple protocols, compact DIN-rail design for reliable industrial RS485 bus
@@ -9,7 +10,9 @@ order: 239
 category: communication-devices
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+rs485 bus sharer;rs485 multiplexer hub;two master one slave rs485;rs485 data distributor;modbus rs485 hub;dlt645 bus sharer;din rail rs485 hub;industrial rs485 sharer;transparent rs485 hub;rs485 conflict resolver;two-master-one-slave arbitration;3×RS485 interfaces with ESD protection;32-bit ARM MCU faster than buffer;transparent transmission supports any protocol;Modbus DLT645 supported;adjustable baud rate 1200\~230400bps;host computer parameter config software;5-second power-on indicator window;DC10-30V reliable input;DIN rail space-saving mount;102×54×33mm;-20\~60C;ordinary-worker connect-and-use no debugging;free remote config cloud forward;EMC GB/T 17626 IV/III;-25~75C 0-95%RH;industrial control bus conflict;two SCADA one PLC shared bus;meter reading dual master;inverter data sharing;energy management multi-platform forward;legacy RS485 bus expansion;fieldbus multiplexing
 
 # 1 Product Overview
 
