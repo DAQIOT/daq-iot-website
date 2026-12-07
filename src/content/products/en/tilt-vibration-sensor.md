@@ -1,6 +1,5 @@
 ---
-title: Wireless Tilt and Vibration Sensor with NB-IoT and MQTT for Bridge
-  Structural Monitoring
+title: Low-Power Time-Lapse Camera - 1920×1080, LTE Cat.1/WiFi, 2-Year Battery, MQTT
 summary: Low-power battery-powered NB-IoT vibration and inclination monitoring
   terminal with adaptive algorithms, collecting vibration and displacement data
   in real time and triggering instant alarms for abnormal collision and damage.
@@ -13,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Tilt Sensor; Wireless Vibration Sensor; NB-IoT Tilt Sensor NB-IoT; Industrial Tilt and Vibration Sensor; Structural Health Monitoring Sensor; Bridge Monitoring Sensor; Bridge Tilt Monitoring Sensor; Wireless Structural Monitoring Sensor; Remote Tilt Monitoring System; NB-IoT Structural Health Monitoring NB-IoT
+B1/3/5/8/20/28 bands, 0.5kg;nb-iot tilt vibration sensor;infrastructure vibration monitor;bridge vibration alarm sensor;guardrail damage detector;highway anti-collision sensor;ip67 wireless tilt sensor;battery vibration logger 3 years;nb-iot asset alarm sensor;±2g acceleration 12.5Hz\~6.66kHz;interrupt-trigger I2C vibration comm;false alarm rate <1% with self-adaptive learning;NB-IoT 23±2dBm B1/2/3/4/5/8/12/13/17/18/19/20/25/26/28/66;MQTT 4800-921600bps default 115200;eSIM supported USB1.1 12Mbps;ARM Cortex-M4 108MHz 256kB+64kB 12bit ADC;-40\~80C store -55~85C 0-90%RH;6000mAh Li-SOCl2 ≤50µA overall PSM 3.5µA;PSM 3.5µA ≥3yr life;55×120×75mm ≤0.5kg IP67;heartbeat 5-9999min configurable;24/7 online monitoring;background authorized time-window flashing
 
 # 1 Product Overview
 
