@@ -1,5 +1,7 @@
 ---
-title: DCS Environmental Protection Monitoring & Management System
+title: DCS Environmental Monitoring & Management System - Real-time
+  Water/Gas/RCO Data Dashboard, Historical Query (≤3 months), Multi-Role Access
+  Control, Tree Org Management
 summary: Distributed environmental monitoring and management platform collecting
   data from environmental analyzers and production equipment for real-time
   monitoring, alarm and report management of industrial plants.
@@ -8,6 +10,10 @@ order: 263
 category: industrial-iot-platform
 hidden: false
 ---
+# **Keyword:**
+
+DCS Environmental Monitoring & Management System - Real-time Water/Gas/RCO Data Dashboard, Historical Query (≤3 months), Multi-Role Access Control, Tree Org Management;real-time big-screen visualization;hourly time-series wastewater curve COD NH3-N pH flow temp;coating VOC methane NMHC smoke flow temp pressure speed;RCO incinerator catalytic chamber temp pressure damper;concentrator rotor adsorption desorption LEL;single-point historical drill-down max 3-month span;role-based access control admin env_common;tree organization user role menu dictionary management;chrome edge web access fullscreen F11;user lifecycle add edit delete reset password export;coating production line exhaust monitoring;printing line exhaust monitoring;wastewater discharge monitoring;RCO incinerator equipment supervision;environmental ledger traceability;factory internal graded access control;industrial park env data dashboard
+
 **Product Details**
 
 DCS Environmental Protection Monitoring & Management System is a distributed control system (DCS) based platform for environmental protection monitoring and management. It collects data from environmental monitoring instruments and production equipment and provides real-time monitoring, alarm management and reporting for industrial plants.
