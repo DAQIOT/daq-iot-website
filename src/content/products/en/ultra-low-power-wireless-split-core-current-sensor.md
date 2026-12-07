@@ -1,5 +1,7 @@
 ---
-title: Ultra-Low-Power Wireless Split-Core Current Sensor with LoRa and NB-IoT
+title: Wireless Current Collection Terminal - Open-Type CT 0~50A/100A
+  Customizable, GPRS/NB-IoT/LoRa, TCP/UDP/HTTP/MQTT JSON, IP65, 3.6V 19Ah
+  Battery, <5uA Standby, 1-Channel AC, ±2%
 summary: Micro-power battery-powered, paired with split-core current
   transformers for non-invasive AC current acquisition. It supports
   NB-IoT/LoRa/GPRS wireless transmission and data reporting by cycle or current
@@ -12,7 +14,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Split Core Current Sensor; Split Core Current Sensor; LoRa Current Sensor LoRa; NB-IoT Current Sensor NB-IoT; Low Power Wireless Current Sensor; Ultra Low Power Current Sensor; Wireless Current Transformer; LoRa Wireless Current Monitoring Sensor LoRa; NB-IoT Current Monitoring Device NB-IoT; Remote Current Monitoring Sensor
+wireless current collection terminal;open ct 4g current sensor;lora current monitor ip65;battery current logger 100a;nb-iot ac current sensor;non-intrusive ct transmitter;open-type transformer 1ch AC 0\~50A/100A custom;DC custom optional;resolution 0.1A accuracy ±2% max 100% cont 150% 1min;GPRS/NB-IoT/LoRa ext/int antenna;TCP/UDP/HTTP/MQTT custom;JSON VoltageCur/IntData2/ICCID/Extend1 signal;collect 1min\~24h remote config;3.6V 19Ah standby <5uA tx 50\~100mA;insulation >100MΩ primary-secondary;PC IP65 120x78x50mm wall/screw hanging CT;-25\~75C 0~95%RH;probe not waterproof outdoor needs cover;AC motor current monitoring;lighting equipment current;air compressor current;HVAC building auto;industrial city network;rural grid transformation;equipment working time monitoring;current phase A/B/C/D dashboard
 
 # 1 Product Overview
 
