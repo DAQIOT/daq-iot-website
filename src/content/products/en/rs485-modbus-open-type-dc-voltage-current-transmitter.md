@@ -1,6 +1,6 @@
 ---
-title: RS485 Modbus Open-Type DC Voltage and Current Transmitter for DC Power
-  Monitoring
+title: DAQ-GP-DCHS485 Open-Type DC Voltage & Current Transmitter - RS485 Modbus,
+  Electromagnetic Isolation, Multi-Channel, 12-24V DC, <5W, DIN Rail
 summary: Adopting split-core structure and optoelectronic & electromagnetic
   isolation design, it collects multi-channel DC voltage and current signals
   based on RS485 Modbus protocol, for online energy consumption monitoring of DC
@@ -12,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-DC Voltage and Current Transmitter; RS485 DC Voltage Sensor RS485; DC Current Transmitter; Open Type DC Current Sensor; Modbus DC Voltage and Current Sensor Modbus; RS485 DC Current Transmitter RS485; DC Power Monitoring Sensor; DC Voltage Monitoring Sensor; Industrial DC Power Monitoring; DC Voltage and Current Monitoring Device
+open type dc voltage transmitter;dc current transmitter rs485;modbus rtu dc power transmitter;non-intrusive dc current sensor;din rail dc transmitter;multi-channel dc transmitter;open type dc voltage transmitter;dc current transmitter rs485;modbus rtu dc power transmitter;non-intrusive dc current sensor;din rail dc transmitter;multi-channel dc transmitter;power communication transportation;environmental protection petrochemical;steel dc equipment monitoring;ac dc voltage current monitoring;plc gateway touch screen interconnection;iot energy data acquisition
 
 # 1 Product Overview
 
