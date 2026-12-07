@@ -1,5 +1,5 @@
 ---
-title: Wireless Liquid Level Sensor with 4G, LoRa and MQTT for Tank Monitoring
+title: Submersible Wireless Liquid Level Sensor - 0-50m ±0.5, LoRaWAN/WiFi, IP65
 summary: Submersible wireless liquid level monitoring terminal measures water
   level based on piezoresistive principle. It supports multiple transmission
   modes including 4G/NB-IoT/LoRa/WiFi, with remote configuration and FOTA
@@ -12,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Liquid Level Sensor; 4G Liquid Level Sensor 4G; LoRa Liquid Level Sensor LoRa; Industrial Liquid Level Sensor; Wireless Tank Level Sensor; Remote Tank Level Monitoring Sensor; MQTT Liquid Level Sensor MQTT; Wireless Tank Monitoring System; 4G Tank Level Monitoring Device 4G; LoRa Wireless Level Monitoring Sensor LoRa
+submersible liquid level sensor;wireless water level transmitter;lorawan level sensor;wifi tank level monitor;ip65 submersible probe;0-50m level sensor;piezoresistive level sensor;wireless tank level logger;water level sensor modbus;underwater level transmitter;diffused silicon piezoresistive Wheatstone bridge;0\~50m range custom;±0.5 accuracy;1s\~24h collection remote config;LoRaWAN/LoRa/WiFi wireless;MQTT/TCP/UDP/HTTP/SSL/Modbus RTU custom;JSON {"depth":,"ID":} cm;7 cloud servers simultaneous;custom heartbeat/registration IMEI;LBS positioning;battery or 12\~36V DC;PC plastic IP65 200×94×60mm;wall/screw + immersion probe;probe waterproof dustproof anti-clogging;-20\~85C 0-95%RH;Aliyun/Baidu/OneNet/Tencent Cloud;built-in SIM \~20 RMB/yr;FOTA upgrade remote config;diffused silicon piezoresistive Wheatstone bridge;0\~50m range custom;±0.5 accuracy;1s\~24h collection remote config;LoRaWAN/LoRa/WiFi wireless;MQTT/TCP/UDP/HTTP/SSL/Modbus RTU custom;JSON {"depth":,"ID":} cm;7 cloud servers simultaneous;custom heartbeat/registration IMEI;LBS positioning;battery or 12\~36V DC;PC plastic IP65 200×94×60mm;wall/screw + immersion probe;probe waterproof dustproof anti-clogging;-20\~85C 0-95%RH;Aliyun/Baidu/OneNet/Tencent Cloud;built-in SIM \~20 RMB/yr;FOTA upgrade remote config
 
 # 1 Product Overview
 
