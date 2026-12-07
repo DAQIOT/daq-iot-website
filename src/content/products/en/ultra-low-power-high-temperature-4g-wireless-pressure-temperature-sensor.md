@@ -1,5 +1,7 @@
 ---
-title: High-Temperature Wireless Pressure and Temperature Sensor with 4G and LoRaWAN
+title: Micro-power High-temp NB-IoT Wireless Temperature & Pressure Sensor -
+  0~2.5MPa, -50~500℃, 4G/NB-IoT/LoRa, HTTP POST/MQTT JSON Push, IP65, 3.6V 19Ah
+  Battery, <5uA Standby, Thread Probe
 summary: Micro-power battery-powered wireless temperature and pressure
   acquisition terminal, supporting 4G/LoRaWAN transmission. The acquisition
   cycle can be configured remotely, and temperature and pressure data is
@@ -13,7 +15,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Pressure and Temperature Sensor; High Temperature Pressure Sensor; Wireless Pressure Sensor; 4G Pressure Sensor 4G; LoRaWAN Pressure Sensor LoRaWAN; Industrial Pressure and Temperature Sensor; High Temperature Pressure Transmitter; Wireless Temperature Monitoring Sensor; Remote Pressure Monitoring Sensor; LoRaWAN Temperature and Pressure Monitoring LoRaWAN
+nb-iot temperature pressure sensor;wireless high temp pressure sensor;lora temp pressure transmitter;micro power pt sensor ip65;battery temp pressure logger;3.6v 19ah sensor;pressure 0\~2.5MPa temp -50\~500C customizable;accuracy ±2% max 100% cont 150% 1min;4G/NB-IoT/LoRa internal antenna;HTTP POST / MQTT JSON active push;any public server forwarding;collect 1min\~24h remote config;3.6V 19Ah standby <5uA work 2\~3mA tx 50\~100mA;threshold change or fixed interval report;PC housing IP65 120x78x50mm;thread probe insert mount wall/screw;-25\~75C 0~95%RH;steam pipeline leak detection;high temp pipe temp pressure;boiler pipeline monitoring;oil gas pipeline;industrial furnace temp;remote no-wiring telemetry;telecom IoT platform default
 
 # 1 Product Overview
 
