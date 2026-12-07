@@ -1,6 +1,6 @@
 ---
-title: Solar-Powered Wireless Dissolved Oxygen and pH Monitor with 4G for Water
-  Quality
+title: Wireless PH Sensor - 0~14pH ±0.1pH, Temp -40~80°C, LoRa/LoRaWAN/WiFi/LAN,
+  MQTT/Modbus, IP64, 12V DC
 summary: Self-powered by solar lithium battery, it adopts fluorescence method to
   detect dissolved oxygen, pH and water temperature. It supports 4G/LoRa/WiFi
   wireless upload, suitable for remote water quality monitoring in off-grid
@@ -13,7 +13,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Dissolved Oxygen Sensor; Wireless Dissolved Oxygen Sensor; Water Quality Monitoring Sensor; 4G Dissolved Oxygen Sensor 4G; pH and Dissolved Oxygen Monitor pH; Wireless pH Sensor pH; Solar Powered Water Quality Monitor; 4G Water Quality Monitoring System 4G; Remote Dissolved Oxygen Monitoring; Solar Powered Water Quality Sensor
+wireless ph sensor;lorawan ph sensor;wifi ph transmitter;ip64 ph sensor;12v dc ph sensor;modbus rtu ph sensor;0-14ph range ±0.1ph accuracy;temp -40\~80°C ±0.5°C;lora lorawan wifi lan wireless;mqtt tcp udp http ssl modbus rtu;json payload {"T":value,"PH":value,"ID":deviceid};7 cloud servers simultaneous;lbs base station positioning;custom heartbeat registration package;fota remote upgrade;12v dc <5w;abs ip64 magnetic adhesive screw;-40\~75°C 0-95% rh;industrial ph measurement;agricultural ph monitoring;water quality ph monitoring;environmental ph data collection;iot ph sensor network;alibaba onenet tencent cloud dock
 
 # 1 Product Overview
 
