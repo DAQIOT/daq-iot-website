@@ -1,5 +1,7 @@
 ---
-title: Wireless Rotation Speed Monitor with 4G, LoRa and MQTT for Rotating Equipment
+title: Wireless Speed Detector - Hall Element 0~15000rpm (60 pts/rev) /
+  0~30000rpm (30 pts/rev) / 0~9000000rpm (1 pt/rev), ±0.5%, LoRa/LoRaWAN/WiFi,
+  MQTT/Modbus, IP64, DC12V <5W
 summary: Hall-effect wireless rotation speed monitoring terminal, supporting
   4G/LoRa/WiFi/Ethernet. It adopts non-invasive rotation speed data acquisition,
   suitable for online speed monitoring of rotating equipment including fans,
@@ -12,7 +14,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless Speed Sensor; Industrial RPM Sensor; Wireless RPM Monitor; 4G Speed Monitoring Sensor 4G; LoRa Speed Sensor LoRa; Rotational Speed Sensor; Motor Speed Monitoring Sensor; Remote RPM Monitoring System; Wireless Rotation Speed Monitor; Industrial Rotating Equipment Monitoring
+wireless speed detector;hall effect rpm sensor;lorawan rpm monitor;wifi rotation speed sensor;ip64 wireless tachometer;dc12v speed sensor;zero-speed switch sensor;hall element senses iron/magnet 0.5\~3mm gap;range 0\~15000rpm@60pts 0\~30000rpm@30pts 0\~9000000rpm@1pt;accuracy ±0.5%;dc12v <5w;lorawan/lora/wifi;mqtt tcp udp http ssl;json {"IMEI":,"RotateSpeed":,"ICCID":};7 cloud centers;custom heartbeat/registration imei;abs ip64 paste mount;suction-cup or rubber-stick antenna internal optional;-30\~75°c 0\~95%rh;built-in sim \~10\~20 yuan/yr or own sim;fota remote config;steam turbine speed;compressor rpm;motor fan pump speed;zero-speed detection;workpiece machining speed;steel pipe coating line speed;gear speed measurement;petrochemical papermaking rotating machinery
 
 # 1 Product Overview
 
