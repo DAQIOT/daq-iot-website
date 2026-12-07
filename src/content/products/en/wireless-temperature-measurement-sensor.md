@@ -1,5 +1,7 @@
 ---
-title: Wireless PT100 Industrial Temperature Sensor with LoRa and NB-IoT
+title: Wireless PT100 & Infrared Temperature Sensor - IR 0~500°C (20:1,
+  ±1.5%/±2.5°C), PT100 -200~800°C (±0.5°C), LoRa/LoRaWAN/WiFi, MQTT/Modbus RTU,
+  IP65, 4.17µA Standby, 122×92×42mm
 summary: PT100 wireless temperature transmitter with up to 8 channels,
   4G/NB-IoT/LoRa, high precision for industrial temperature monitoring in
   metallurgy, power and chemical industries.
@@ -10,7 +12,7 @@ hidden: false
 ---
 # **Keyword:**
 
-Wireless PT100 Temperature Sensor PT100; Industrial PT100 Temperature Sensor PT100; LoRa PT100 Temperature Sensor LoRa PT100; NB-IoT PT100 Temperature Sensor NB-IoT PT100; Wireless Industrial Temperature Sensor; PT100 RTD Temperature Sensor PT100; Remote PT100 Temperature Monitoring PT100; LoRa Wireless Temperature Sensor LoRa; NB-IoT Wireless Temperature Sensor NB-IoT; Industrial Wireless Temperature Monitoring
+wireless ir temperature sensor;pt100 wireless thermometer;lorawan infrared temp sensor;wifi pt100 transmitter;ip65 wireless temp sensor;non-contact temp logger;battery ir thermometer;dual-mode temp sensor;ir non-contact 0\~500°c custom higher, distance factor 20:1, err max(±1.5%, ±2.5°c);pt100 probe -200\~800°c ±0.5°c, k-type thermocouple optional;default 12h collect freq remote cfg;li battery standby 4.17µa / 15.029µw, dc 12v/220vac option for GP model;lorawan/lora/wifi;mqtt tcp udp http ssl modbus rtu;json {"temp":,"ID":};7 cloud centers;lbs;custom heartbeat/reg imei;pc/abs/pmma ip65 122x92x42mm;built-in antenna ext optional;wall/screw/paste/cable-tie;fota;built-in sim 1st yr free ~20/yr after;industrial furnace surface temp;moving/inaccessible target temp;pipeline skin temp;motor bearing temp;cold/hot equipment scan;warehouse freezer pt100;substation infrared patrol;hard-to-reach asset monitoring
 
 # 1 Product Overview
 
