@@ -1,5 +1,5 @@
 ---
-title: Low-Power Timed Photography Camera
+title: Low-Power Time-Lapse Camera - 1920×1080, LTE Cat.1/WiFi, 2-Year Battery, MQTT
 summary: Ultra-low-power WiFi / 4G Cat.1 timed snapshot camera, battery-powered
   with MQTT upload for remote meter reading and equipment status monitoring in
   factories.
@@ -8,7 +8,9 @@ order: 247
 category: industrial-cameras
 hidden: false
 ---
-**Product Details**
+# **Keyword:**
+
+low power time lapse camera;wireless scheduled image camera;battery timed snapshot camera;4g lte cat1 camera;wifi time lapse camera;2-year battery camera;remote meter reading camera;machine condition monitoring camera;1920x1080 high-res camera;LTE Cat.1 cellular or WiFi versions;close-focus and ultra-close-focus lens options (PN 1020 10-20cm / PN 0510 5-10cm);external fill light auto/custom/always-on/off;light threshold 55 default 0-100 config;interval scheduled alarm-triggered button-triggered capture;standard MQTT JSON Base64 JPEG;QoS0/1/2 username password;40-image offline buffer auto-retransmit;intelligent sleep 1min no connect 5min no config;2 AA alkaline (WiFi) or 2 LiFe (4G);Type-C 5V/1A priority no charging;SSID DAQ-LP-CAMWiFi_xxxxxx 192.168.1.1;1/4-20 UNC standard bracket;firmware upgrade;ts devName devMac battery snapType localtime imageSize;remote meter reading factory;machine condition monitoring;indoor scheduled image capture;unattended visual monitoring;asset snapshot logging;low-light inspection;time-lapse evidence collection
 
 # 1 Product Overview
 
