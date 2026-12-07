@@ -1,5 +1,5 @@
 ---
-title: Wireless acquisition terminal for Industrial & IoT Data Acquisition Devices
+title: 4G Wireless RTU Data Terminal - MQTT/Modbus RTU, 7 Cloud Centers, LBS, FOTA
 summary: Wireless acquisition terminal for industrial and IoT data acquisition
   devices. Supports real-time data collection, remote monitoring, and seamless
   integration with SCADA, MES, and cloud platforms.
@@ -7,6 +7,10 @@ image: /images/products/1755067453869133.png
 order: 15
 category: data-acquisition-terminals
 ---
+# Keyword:
+
+4g wireless rtu;industrial 4g data terminal;mqtt modbus rtu gateway;serial to network 4g converter;7 cloud servers rtu;lbs positioning rtu;oneonet aliyun rtu;wireless data logger 4g;rs485 4g rtu;modbus tcp 4g gateway;4G mobile/unicom/telecom high-speed access;serial-to-network bidirectional transparent;custom heartbeat signal strength;custom registration packet IMEI;up to 7 cloud servers simultaneous;MQTT/TCP/UDP/HTTP/SSL/Modbus RTU custom;JSON {"ID":,"XXX":};LBS base station positioning;12V DC 5.5×2.1mm center-positive <5W;external multi-sensor support;remote config FOTA upgrade;Aliyun/Baidu Tiangong/OneNet/Tencent Cloud triplets;built-in SIM \~10-20 RMB/yr or own SIM;-30\~75C 0-95%RH;PC housing 102×54×33mm 0.35kg;NetAssist receive test;any public IP/port server;protocol custom;industrial IoT quick deployment;no-wiring sensor networking;multi-sensor remote telemetry;public cloud platform reporting;legacy serial device retrofit;remote equipment monitoring;unattended field data collection;SCADA edge uplink
+
 # 1 **Product overview**
 
 SC-GP-GWRTU supports 4G high-speed access of mobile, China Unicom and China Telecom. The software has perfect functions, covering the vast majority of conventional application scenarios. Users only need to realize the two-way data transmission from the serial port to the network through simple Settings. And support custom registration package, heartbeat package function, and support the connection to OneNET, Ali Cloud, Baidu Cloud, Tencent cloud and other cloud platforms.
@@ -25,11 +29,10 @@ Free Internet of Things solution consulting services!
 
 # 3 **Product characteristics parameters**
 
-##  3.1 **electrical character**
+## 3.1 **electrical character**
 
-- Power supply mode: 12V DC power supply (power interface: DC5.5*2.1mm master head socket, positive and negative outside inside)
-
-- Working power consumption: less than 5W
+* Power supply mode: 12V DC power supply (power interface: DC5.5*2.1mm master head socket, positive and negative outside inside)
+* Working power consumption: less than 5W
 
 ## 3.2 **Communication characteristics**
 
@@ -49,9 +52,9 @@ Positioning: Support LBS base station positioning to facilitate the query of dev
 
 ## 3.3 **structural property**
 
-##  3.4 **work environment**
+## 3.4 **work environment**
 
-- Temperature-30°C~75°C, humidity of 0~95%
+* Temperature-30°C\~75°C, humidity of 0\~95%
 
 # 4 **Product core advantages**
 
@@ -67,9 +70,9 @@ u **Support for the external multiplex sensor**
 
 u **Support remote configuration parameters and FOTA remote upgrade to minimize the personnel cost of site construction and maintenance**
 
-#  5 **Data reporting communication protocol**
+# 5 **Data reporting communication protocol**
 
-##  5.1 **Protocol parsing instructions**
+## 5.1 **Protocol parsing instructions**
 
 For UDP / TCP / MQTT / HTTP and other push methods, users should provide the IP address and port number of the public network of the cloud server to receive the data.
 
@@ -93,7 +96,7 @@ If you need to customize other communication protocols, you can contact the busi
 
 # 6 **Platform docking**
 
-##  6.1 **Default platform**
+## 6.1 **Default platform**
 
 The product is connected to our designated open industrial Internet of Things platform by default, and the platform interface is as follows:
 
@@ -121,22 +124,22 @@ Registration code: DGRUa7Vr9KYGunwJ
 
 ## FAQ
 
-### 1\. What devices can this terminal connect to?
+### 1. What devices can this terminal connect to?
 
 Supports a wide range of industrial and IoT devices including sensors, meters, and PLCs.
 
-### 2\. Which wireless protocols are supported?
+### 2. Which wireless protocols are supported?
 
 Supports LoRa, NB-IoT, 4G, and other standard industrial wireless protocols.
 
-### 3\. Is remote monitoring possible?
+### 3. Is remote monitoring possible?
 
 Yes, it allows real-time monitoring and parameter management remotely.
 
-### 4\. Can it be integrated with SCADA or cloud platforms?
+### 4. Can it be integrated with SCADA or cloud platforms?
 
 Yes, it supports seamless integration with SCADA, MES, and cloud IoT platforms.
 
-### 5\. Is it suitable for harsh industrial environments?
+### 5. Is it suitable for harsh industrial environments?
 
 Yes, the terminal is designed for vibration, dust, and temperature extremes.
