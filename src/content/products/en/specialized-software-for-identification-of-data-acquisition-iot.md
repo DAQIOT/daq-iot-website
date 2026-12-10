@@ -6,7 +6,7 @@ summary: IoT data‑acquisition software compatible with diverse terminals and
   mainstream industrial protocols, featuring real‑time monitoring and
   threshold‑based alarms, capable of integrating with SCADA, EMS and cloud
   platforms for large‑scale industrial device networking.
-image: /images/products/1755068889938831.jpg
+image: /images/xb16.jpg
 order: 3
 category: aivision-ocr
 ---
