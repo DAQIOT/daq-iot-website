@@ -6,7 +6,7 @@ summary: Meter vision OCR recognition software for digital and pointer dials,
   sites.
 image: /images/ms96.png
 order: 4
-category: aivision-ocr
+category: local-ocr-vision-software
 ---
 # 1 **illustrate**
 
