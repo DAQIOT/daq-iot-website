@@ -70,6 +70,99 @@
     ]
   };
 
+  // ─────────────────────────────────────────────────────────────
+  // ③ 项目案例 / ⑥ 方案库：后台列表的「筛选」下拉
+  //   跟「① 产品」一致，直接用 Decap 原生 view_filters（按 frontmatter 字段过滤，不依赖 DOM）。
+  //   注意：Decap 内核对多个已选筛选项用 every（交集），同一字段多选会互相抵消，
+  //   所以每个集合只提供一组同字段的分类筛选项，当作单选用。
+  // ─────────────────────────────────────────────────────────────
+  function escapeRe(s) {
+    return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+  function exactPattern(values) {
+    return '^(?:' + values.filter(Boolean).map(escapeRe).join('|') + ')$';
+  }
+
+  // 「项目案例」的所属行业：三种语言共用同一组中文值（industry 是 i18n:duplicate）
+  var CASE_INDUSTRIES = ['智能制造', '光伏新能源', '智慧城市', '电力与能源', '智慧矿山', '其他'];
+  var CASE_FILTERS = [{ label: '全部行业', field: 'industry', pattern: '.*' }].concat(
+    CASE_INDUSTRIES.map(function (v) {
+      return {
+        label: v === '其他' ? '其他（暂未归类）' : v,
+        field: 'industry',
+        pattern: exactPattern([v])
+      };
+    })
+  );
+
+  // plan-cats.json 取不到时的兜底候选（value = 下拉显示名，raws = md 里可能出现的原始写法）
+  var PLAN_CAT_FALLBACK = {
+    zh: [
+      { value: '智能制造', raws: ['智能制造'] },
+      { value: '电力与能源', raws: ['电力与能源'] },
+      { value: '机器视觉与仪表识别', raws: ['机器视觉与仪表识别'] },
+      { value: '其他', raws: ['其他'] }
+    ],
+    en: [
+      { value: 'Smart Manufacturing', raws: ['Smart Manufacturing', '智能制造'] },
+      { value: 'Power & Energy', raws: ['Power & Energy', '电力与能源'] },
+      { value: 'Machine Vision & Meter Reading', raws: ['Machine Vision & Meter Reading', '机器视觉与仪表识别'] },
+      { value: 'Others', raws: ['Others', '其他'] }
+    ],
+    de: [
+      { value: '智能制造', raws: ['智能制造'] },
+      { value: '电力与能源', raws: ['电力与能源'] },
+      { value: '机器视觉与仪表识别', raws: ['机器视觉与仪表识别'] },
+      { value: '其他', raws: ['其他'] }
+    ]
+  };
+
+  // 方案库筛选项：优先用站上真实分类（含英文库自行新增的分类），取不到再用兜底列表
+  function buildPlanFilters(catalog, l) {
+    var cats =
+      catalog && Array.isArray(catalog.categories) && catalog.categories.length
+        ? catalog.categories
+        : PLAN_CAT_FALLBACK[l] || PLAN_CAT_FALLBACK.zh;
+    var out = [{ label: '全部分类', field: 'category', pattern: '.*' }];
+    cats.forEach(function (c) {
+      var raws = c.raws && c.raws.length ? c.raws.slice() : [c.value];
+      // 本地化显示名本身也可能就是原始写法，补进去避免漏匹配
+      if (raws.indexOf(c.value) < 0) raws.push(c.value);
+      var parts = raws.filter(Boolean).map(escapeRe);
+      // 「其他 / Others」额外覆盖「分类留空」的方案（站上会把留空的归到 other）
+      var pat = c.key === 'other' ? '^(?:' + parts.join('|') + '|)$' : '^(?:' + parts.join('|') + ')$';
+      out.push({ label: c.value, field: 'category', pattern: pat });
+    });
+    return out;
+  }
+
+  // 拉取构建期产物 /<lang>/plan-cats.json，带 2.5s 超时兜底，绝不阻塞 CMS 初始化
+  function loadPlanCatalog(l) {
+    return new Promise(function (resolve) {
+      var settled = false;
+      function done(v) {
+        if (!settled) {
+          settled = true;
+          resolve(v);
+        }
+      }
+      var timer = setTimeout(function () { done(null); }, 2500);
+      try {
+        var url = new URL('../' + l + '/plan-cats.json', location.href).href;
+        fetch(url, { cache: 'no-store' })
+          .then(function (r) { return r && r.ok ? r.json() : null; })
+          .then(function (d) {
+            clearTimeout(timer);
+            done(d && Array.isArray(d.categories) && d.categories.length ? d : null);
+          })
+          .catch(function () { clearTimeout(timer); done(null); });
+      } catch (e) {
+        clearTimeout(timer);
+        done(null);
+      }
+    });
+  }
+
   // 分类名称映射（slug -> 显示名称），用于产品列表分组标题替换
   var CATEGORY_MAP = {
     zh: {
@@ -642,9 +735,13 @@
   // ============================================================
   // 按语言派生全部 12 个集合后初始化 CMS
   // ============================================================
-  fetch('config.yml?v=' + Date.now())
-    .then(function (r) { return r.text(); })
-    .then(function (text) {
+  Promise.all([
+    fetch('config.yml?v=' + Date.now()).then(function (r) { return r.text(); }),
+    loadPlanCatalog(lang)
+  ])
+    .then(function (res) {
+      var text = res[0];
+      var planCatalog = res[1];
       var config = jsyaml.load(text);
       config.backend = config.backend || {};
       config.backend.site_id = config.backend.site_id || 'daq-iot-website';
@@ -672,7 +769,10 @@
         derived.push(categories);
       }
       if (templates.cases) {
-        derived.push(derive(templates.cases, 'src/content/cases/' + lang, '③ 项目案例'));
+        var casesCol = derive(templates.cases, 'src/content/cases/' + lang, '③ 项目案例');
+        // 列表顶部「筛选」下拉：按所属行业过滤（选项与案例编辑页的行业下拉一致）
+        casesCol.view_filters = CASE_FILTERS;
+        derived.push(casesCol);
       }
       if (templates.downloads) {
         derived.push(derive(templates.downloads, 'src/content/downloads/' + lang, '④ 下载中心'));
@@ -759,6 +859,10 @@
             if (f.name === 'summary') f.required = false;
           });
         }
+        // 列表顶部「筛选」下拉：按一级分类过滤。
+        // 候选项来自 /<lang>/plan-cats.json，英文库自行新增的分类在下次部署后会自动出现；
+        // pattern 用 md 里的原始写法匹配，所以「英文稿沿用中文分类名」的条目也能筛到。
+        plan.view_filters = buildPlanFilters(planCatalog, lang);
         derived.push(plan);
       }
       // ⑦ 资源库（文档/RMA/培训）：同样三语共用，不按语言派生
