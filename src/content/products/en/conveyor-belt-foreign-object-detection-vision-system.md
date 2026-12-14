@@ -6,7 +6,7 @@ summary: AI foreign object detection platform for conveyor belts, connecting
   identification. It supports multi-camera synchronous acquisition and
   multi-protocol upload, integrates with SCADA/MES, and applies to mine conveyor
   belts, grain sorting and production line appearance inspection scenarios.
-image: /images/products/1783303866478085.png
+image: /images/xb200.png
 order: 265
 category: aivision-ocr
 hidden: false
@@ -21,7 +21,7 @@ The Conveyor-Belt Aggregate Foreign-Object Detection System (DAQ-BFODS) is an in
 
 The system supports concurrent acquisition from multiple cameras, local SQLite data storage, a web-service interface and MQTT / Modbus data upload, and can integrate flexibly with existing SCADA / MES systems. The recognition model can be replaced and retrained, adapting to mining conveyor belts, grain sorting, factory production lines and many other scenarios.
 
-![](/images/products/1783303794156412.png)
+![](/images/xb200.png)
 
 **Note:** This document is intended for system deployment personnel, on-site operators and model-debugging engineers. For SDK development integration documentation, please contact technical support.
 
