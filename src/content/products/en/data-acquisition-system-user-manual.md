@@ -3,7 +3,7 @@ title: Industrial Data Acquisition & SCADA System - Modbus, OPC-UA, Siemens S7,
   IEC104, DL/T645
 summary: Industrial Data Acquisition System Solution | Real-Time IIoT Data
   Logging, SCADA Integration & Remote Monitoring Platform
-image: /images/products/1755140656339119.jpg
+image: /images/xb202.png
 order: 6
 category: industrial-iot-platform
 ---
