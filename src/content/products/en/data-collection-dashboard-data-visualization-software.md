@@ -4,7 +4,7 @@ title: Data Acquisition Dashboard - Zero-Code BI Visualization for Industrial
 summary: Multi-terminal visualization dashboard software with drag-and-drop
   configuration, multi-source data access for privately deployed large-screen
   cockpit display.
-image: /images/products/1755068175810044.jpg
+image: /images/xb201.png
 order: 1
 category: data-visualization-system
 ---
