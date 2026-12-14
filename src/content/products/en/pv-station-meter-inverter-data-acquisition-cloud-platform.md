@@ -2,14 +2,14 @@
 title: PV Power Station Grid-Connected Energy Data Acquisition - Meters &
   Inverters to Cloud Platform
 summary: Overall Data Acquisition Solution for PV Power Station Project Monitoring & O&M
-image: /images/products/1695884741452307.jpg
+image: /images/xb203.png
 order: 230
 category: industrial-iot-platform
 hidden: false
 ---
 **Product Details**
 
-![](/images/products/1695883954413432.png)
+![](/images/xb203.png)
 
 **Overall Data Acquisition Solution for PV Power Station Project Monitoring & O&M**
 
