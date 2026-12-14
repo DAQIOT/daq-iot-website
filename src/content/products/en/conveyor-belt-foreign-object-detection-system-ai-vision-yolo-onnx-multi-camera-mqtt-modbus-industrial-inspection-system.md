@@ -6,7 +6,7 @@ summary: AI foreign object detection platform for conveyor belts, connecting
   identification. It supports multi-camera synchronous acquisition and
   multi-protocol upload, integrates with SCADA/MES, and applies to mine conveyor
   belts, grain sorting and production line appearance inspection scenarios.
-image: /images/products/1783303866478085.png
+image: /images/xb200.png
 order: 265
 category: local-ocr-vision-software
 hidden: false
