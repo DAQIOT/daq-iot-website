@@ -60,6 +60,8 @@ This module provides comprehensive detailed parameter monitoring for equipment, 
 
 ![](/images/3qp.png)
 
+### MDC-ALarm Management-Alarm Records
+
 This module centrally manages equipment alarm information, enabling accurate traceability and efficient handling of equipment abnormal states through detailed records and statistics.
 
 **· Detailed Alarm Information for Each Device**: Fully records core content such as equipment number, alarm code, and alarm details, ensuring that abnormal information is traceable and analyzable.
@@ -155,8 +157,6 @@ This module focuses on the core process parameters during machine tool machining
 **· Time-Series Trend Visualization**: Precisely presents the dynamic change rules of each parameter along the time axis in the form of multi-dimensional curve charts, intuitively capturing key nodes such as parameter mutations and abnormal fluctuations.
 
 **· Machining Process Traceability**: Supports precise data filtering by workshop, equipment, and time interval, and realizes the query, verification, and traceability of the machining process combined with real-time parameter annotations, providing core data support for process optimization and quality analysis.
-
- 
 
 ![](/images/14qp.png)
 
